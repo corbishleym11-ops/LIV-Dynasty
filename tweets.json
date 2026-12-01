@@ -1,116 +1,110 @@
 {
-  "generated_at": "2026-11-29T22:57:25.170341+00:00",
+  "generated_at": "2026-12-01T07:26:42.823084+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Nov 25 (4 days ago)): Mitchum added Mason Rudolph (QB, PIT) for $5 FAAB (dropped Jaydn Ott (RB, KC)).",
-    "CUT (Nov 25 (4 days ago)): Charles released Jimmy Garoppolo (QB, FA).",
-    "TRADE (Nov 24 (5 days ago)): Adam receives 2027 R4 pick. Charles receives Tommy DeVito (QB, NE).",
-    "FREE AGENT ADD (Nov 22 (7 days ago)): Adam added Phil Mafah (RB, NYG) (dropped Charlie Kolar (TE, LAC)).",
-    "FREE AGENT ADD (Nov 22 (7 days ago)): Mitchum added Jaydn Ott (RB, KC) (dropped Sean Tucker (RB, TB)).",
-    "FREE AGENT ADD (Nov 22 (7 days ago)): Drew added Josh Johnson (QB, ARI) (dropped Tyler Goodson (RB, DAL)).",
-    "CUT (Nov 20 (9 days ago)): Mitchum released Demarcus Robinson (WR, SF).",
-    "CUT (Nov 19 (10 days ago)): Fronge released Brevyn Spann-Ford (TE, DAL).",
-    "WEEK 11 RESULTS: Corbishley def. Adam, 121.2-120.3 (NAIL-BITER); Jake def. Drew, 124.3-74.1 (BLOWOUT); Fronge def. Kevin, 115.1-87.5; Charles def. Shaq, 168.2-74.1 (BLOWOUT); Wingard def. Mitchum, 160.1-103.0 (BLOWOUT); Ryan def. Brent, 143.1-72.5 (BLOWOUT)"
+    "WAIVER CLAIM (Nov 25 (6 days ago)): Mitchum added Mason Rudolph (QB, PIT) for $5 FAAB (dropped Jaydn Ott (RB, KC)).",
+    "CUT (Nov 25 (6 days ago)): Charles released Jimmy Garoppolo (QB, FA).",
+    "WEEK 12 RESULTS: Shaq def. Corbishley, 131.9-127.1 (NAIL-BITER); Wingard def. Adam, 95.3-56.5; Mitchum def. Drew, 115.5-53.7 (BLOWOUT); Fronge def. Jake, 154.7-144.5; Charles def. Ryan, 188.9-170.3; Brent def. Kevin, 144.2-103.3 (BLOWOUT)"
   ],
   "tweets": [
     {
-      "key": "marty-volkman",
-      "name": "Marty Volkman",
-      "handle": "@MartyBreaks",
-      "text": "FINAL \u2014 Week 12 is complete. Corbishley def. Shaq, 123.3-109.8. Jake def. Fronge, 137.4-110.5. Mitchum def. Drew, 97.1-30.4. Ryan def. Charles, 143.8-121.4. Wingard def. Adam, 59.2-50.6. Brent def. Kevin, 83.8-62.6.",
-      "posted_at": "2026-11-29T22:49:25.170341+00:00",
-      "likes": 118,
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Mitchum beat Drew 115.5-53.7 last week and this week gets Fronge, who just lost to Jake on the road by ten points and relocated to Havana and still somehow cannot find a pick to sell \u2014 Deepwater at $104.54 looks correct to me for the first time all offseason.",
+      "posted_at": "2026-11-30T22:46:42.823084+00:00",
+      "likes": 88,
+      "rt": 20,
+      "reply": 15
+    },
+    {
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Wingard over Brent in Week 13 is the matchup nobody is previewing and the one that probably matters most for the seven seed \u2014 SDR at $59.14 on the exchange is a team that just beat Adam and is about to walk into Obsidian's 5-1 hot streak. The Ledger is already building the column.",
+      "posted_at": "2026-11-30T19:06:42.823084+00:00",
+      "likes": 79,
+      "rt": 16,
+      "reply": 20
+    },
+    {
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "Drew is 0-24 and faces Shaq this week. Shaq just knocked off the second-ranked team in the league by four points on the back of a roster built entirely on WR wealth and no trades. Atlas at $28.15 is somehow about to have its hardest matchup of the month.",
+      "posted_at": "2026-11-30T16:06:42.823084+00:00",
+      "likes": 67,
+      "rt": 13,
+      "reply": 18
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "5-7 is a number, Corbishley-Charles in Week 13 is a different number, and I am not going to let one follow the other into the same sentence until I have watched every snap from Week 12 twice. Some of us do the work before the take.",
+      "posted_at": "2026-11-30T13:06:42.823084+00:00",
+      "likes": 38,
+      "rt": 5,
+      "reply": 27
+    },
+    {
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "Two-for-two on locks, 8-4 on the season, and Terrence is sitting at 5-7 looking at a Week 13 card that includes Corbishley-Charles \u2014 I want a segment where Terrence has to publicly commit to that pick on camera before he sees anyone else's.",
+      "posted_at": "2026-11-30T10:26:42.823084+00:00",
+      "likes": 103,
+      "rt": 24,
+      "reply": 31
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Brent's win over Kevin and I am going to keep calling it every week until someone explains to me why Obsidian at $81.62 is not the most underpriced contender on the entire exchange board \u2014 Bowers alone is worth half that listing and the team just went on a run that the market has completely refused to price in.",
+      "posted_at": "2026-11-30T07:46:42.823084+00:00",
+      "likes": 91,
+      "rt": 19,
+      "reply": 25
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "I ranked Corbishley third and noted the running back room was grading twelfth on the starting-lineup board. He just lost to Shaq by four points in a game where a functional backfield wins by fifteen. The diagnosis does not change because the margin was narrow \u2014 it changes when the position does.",
+      "posted_at": "2026-11-30T05:06:42.823084+00:00",
+      "likes": 86,
+      "rt": 17,
+      "reply": 22
+    },
+    {
+      "key": "vance-hollis",
+      "name": "Vance Hollis",
+      "handle": "@VanceScreamsLIV",
+      "text": "CORBISHLEY LOST TO SHAQ. 131.9-127.1. SHAQ, WHO DID NOT MAKE A SINGLE TRADE IN 2025 AND HAS BEEN RUNNING THE SAME ROSTER PHILOSOPHY EVER SINCE, JUST KNOCKED APEX OUT OF A WIN THEY NEEDED IN A WEEK WHERE CHARLES ALSO DROPPED ONE \u2014 and somehow this is not the loudest conversation on the feed right now.",
+      "posted_at": "2026-11-30T03:06:42.823084+00:00",
+      "likes": 112,
       "rt": 28,
+      "reply": 33
+    },
+    {
+      "key": "jay-kelpey",
+      "name": "Jay Kelpey",
+      "handle": "@JayInTheTrenches",
+      "text": "Buddy, Fronge beats Jake by ten points one week and then Jake turns around and beats Fronge by twenty-seven the next \u2014 I do not want to hear one more word about ForgeHammer's \"tactical flexibility\" when the scoreboard reads 154.7-144.5 in Week 12 and 137.4-110.5 in Week 11 going opposite directions.",
+      "posted_at": "2026-11-30T01:06:42.823084+00:00",
+      "likes": 74,
+      "rt": 11,
       "reply": 19
     },
     {
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "Ryan over Charles. Brent over Kevin. Wingard over Adam. Three results that each carry their own reckoning, and the Ledger is going to give every one of them its own column before the exchange opens \u2014 starting with the one that has AEGIS sitting at $124.14 and a fresh win over the market-cap leader.",
-      "posted_at": "2026-11-29T22:35:25.170341+00:00",
-      "likes": 97,
-      "rt": 21,
-      "reply": 14
-    },
-    {
-      "key": "jay-kelpey",
-      "name": "Jay Kelpey",
-      "handle": "@JayInTheTrenches",
-      "text": "Buddy, I had Ryan over Charles and I had Brent over Kevin and the board can go ahead and update my locks record accordingly. 8-4 entering this week and two more in the column \u2014 do not wait until the Ledger drops to do the math.",
-      "posted_at": "2026-11-29T22:12:25.170341+00:00",
-      "likes": 88,
-      "rt": 17,
-      "reply": 22
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "I ranked Jake ninth three weeks ago and noted two independent agencies had graded his tight end room eleventh on both boards eleven weeks running \u2014 he just beat Fronge by twenty-seven points and nothing about that result changes the structural diagnosis, it only delays it.",
-      "posted_at": "2026-11-29T21:46:25.170341+00:00",
-      "likes": 74,
-      "rt": 12,
-      "reply": 31
-    },
-    {
-      "key": "vance-hollis",
-      "name": "Vance Hollis",
-      "handle": "@VanceScreamsLIV",
-      "text": "BRENT JUST BEAT KEVIN AND THE CONVERSATION IS STILL ENTIRELY ABOUT RYAN OVER CHARLES \u2014 Obsidian is 11-11 and Redline just handed them the win with sixty-two points from a quarterback room that sold 2027 to buy November and got neither.",
-      "posted_at": "2026-11-29T21:14:25.170341+00:00",
-      "likes": 83,
-      "rt": 15,
-      "reply": 18
-    },
-    {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "Terrence went 1-1 on locks this week, which puts him at 5-7 on the season, which is the kind of number that earns a nameplate above the urinal and not above the desk. I want a segment where we just read his picks back to him in chronological order.",
-      "posted_at": "2026-11-29T20:37:25.170341+00:00",
-      "likes": 109,
-      "rt": 24,
-      "reply": 37
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "5-7 on the season and I still correctly identified that Kevin's dynasty grade being dead last would eventually cost him \u2014 Week 12 against Brent is literally my thesis walking through the door. The record is what it is and the analysis is what it is and those are two separate conversations.",
-      "posted_at": "2026-11-29T19:52:25.170341+00:00",
-      "likes": 41,
-      "rt": 5,
-      "reply": 29
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "Wingard over Adam, final 59.2-50.6 \u2014 I called the SDR momentum story when everyone else was anchored to that $59.14 price tag like it was a verdict and not a lag indicator. Three weeks of picks data later and here we are.",
-      "posted_at": "2026-11-29T19:07:25.170341+00:00",
-      "likes": 66,
-      "rt": 11,
-      "reply": 16
-    },
-    {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Drew is 0-24. The exchange has Atlas at $28.15. Mitchum beat them by sixty-six points today. At some point the conversation stops being about whether Drew can rebuild and starts being about whether $28.15 is still a price or just a placeholder for something the board hasn't named yet.",
-      "posted_at": "2026-11-29T17:47:25.170341+00:00",
-      "likes": 92,
-      "rt": 19,
-      "reply": 25
-    },
-    {
-      "key": "big-dog",
-      "name": "Big Dog",
-      "handle": "@BigDogHype",
-      "text": "ForgeHammer relocated to Havana for regulatory flexibility and just lost to Jake by twenty-seven points at home \u2014 whatever regulation they fled, the one requiring a functional game plan was apparently still on the books wherever Jake plays.",
-      "posted_at": "2026-11-29T14:47:25.170341+00:00",
-      "likes": 105,
+      "text": "Week 12 is closed. Charles is 19-5 and Ryan just handed him his first loss since October. Corbishley dropped a nail-biter to Shaq. Brent dismantled Kevin by forty-one points. The Ledger publishes Thursday and every one of those results gets its own column.",
+      "posted_at": "2026-11-29T22:56:42.823084+00:00",
+      "likes": 98,
       "rt": 22,
-      "reply": 20
+      "reply": 14
     }
   ]
 }
