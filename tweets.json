@@ -1,110 +1,113 @@
 {
-  "generated_at": "2026-12-01T07:26:42.823084+00:00",
+  "generated_at": "2026-12-02T14:14:26.752359+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Nov 25 (6 days ago)): Mitchum added Mason Rudolph (QB, PIT) for $5 FAAB (dropped Jaydn Ott (RB, KC)).",
-    "CUT (Nov 25 (6 days ago)): Charles released Jimmy Garoppolo (QB, FA).",
+    "CUT (Dec 01 (yesterday)): Fronge released Laquon Treadwell (WR, IND).",
+    "TRADE (Dec 01 (yesterday)): Corbishley receives 2027 R2 pick. Kevin receives Sam Darnold (QB, SEA).",
+    "TRADE (Dec 01 (yesterday)): Adam receives 2028 R3 pick. Fronge receives Treylon Burks (WR, WAS).",
+    "WAIVER CLAIM (Nov 25 (7 days ago)): Mitchum added Mason Rudolph (QB, PIT) for $5 FAAB (dropped Jaydn Ott (RB, KC)).",
+    "CUT (Nov 25 (7 days ago)): Charles released Jimmy Garoppolo (QB, FA).",
     "WEEK 12 RESULTS: Shaq def. Corbishley, 131.9-127.1 (NAIL-BITER); Wingard def. Adam, 95.3-56.5; Mitchum def. Drew, 115.5-53.7 (BLOWOUT); Fronge def. Jake, 154.7-144.5; Charles def. Ryan, 188.9-170.3; Brent def. Kevin, 144.2-103.3 (BLOWOUT)"
   ],
   "tweets": [
     {
-      "key": "big-dog",
-      "name": "Big Dog",
-      "handle": "@BigDogHype",
-      "text": "Mitchum beat Drew 115.5-53.7 last week and this week gets Fronge, who just lost to Jake on the road by ten points and relocated to Havana and still somehow cannot find a pick to sell \u2014 Deepwater at $104.54 looks correct to me for the first time all offseason.",
-      "posted_at": "2026-11-30T22:46:42.823084+00:00",
-      "likes": 88,
-      "rt": 20,
-      "reply": 15
-    },
-    {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Wingard over Brent in Week 13 is the matchup nobody is previewing and the one that probably matters most for the seven seed \u2014 SDR at $59.14 on the exchange is a team that just beat Adam and is about to walk into Obsidian's 5-1 hot streak. The Ledger is already building the column.",
-      "posted_at": "2026-11-30T19:06:42.823084+00:00",
-      "likes": 79,
-      "rt": 16,
-      "reply": 20
-    },
-    {
-      "key": "chad-bellwether",
-      "name": "Chad Bellwether",
-      "handle": "@ChadTakesLIV",
-      "text": "Drew is 0-24 and faces Shaq this week. Shaq just knocked off the second-ranked team in the league by four points on the back of a roster built entirely on WR wealth and no trades. Atlas at $28.15 is somehow about to have its hardest matchup of the month.",
-      "posted_at": "2026-11-30T16:06:42.823084+00:00",
-      "likes": 67,
-      "rt": 13,
-      "reply": 18
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "5-7 is a number, Corbishley-Charles in Week 13 is a different number, and I am not going to let one follow the other into the same sentence until I have watched every snap from Week 12 twice. Some of us do the work before the take.",
-      "posted_at": "2026-11-30T13:06:42.823084+00:00",
-      "likes": 38,
-      "rt": 5,
-      "reply": 27
-    },
-    {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "Two-for-two on locks, 8-4 on the season, and Terrence is sitting at 5-7 looking at a Week 13 card that includes Corbishley-Charles \u2014 I want a segment where Terrence has to publicly commit to that pick on camera before he sees anyone else's.",
-      "posted_at": "2026-11-30T10:26:42.823084+00:00",
-      "likes": 103,
-      "rt": 24,
-      "reply": 31
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Brent's win over Kevin and I am going to keep calling it every week until someone explains to me why Obsidian at $81.62 is not the most underpriced contender on the entire exchange board \u2014 Bowers alone is worth half that listing and the team just went on a run that the market has completely refused to price in.",
-      "posted_at": "2026-11-30T07:46:42.823084+00:00",
-      "likes": 91,
-      "rt": 19,
-      "reply": 25
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "I ranked Corbishley third and noted the running back room was grading twelfth on the starting-lineup board. He just lost to Shaq by four points in a game where a functional backfield wins by fifteen. The diagnosis does not change because the margin was narrow \u2014 it changes when the position does.",
-      "posted_at": "2026-11-30T05:06:42.823084+00:00",
-      "likes": 86,
-      "rt": 17,
-      "reply": 22
+      "key": "vivienne-ashcroft",
+      "name": "Vivienne Ashcroft",
+      "handle": "@VivienneOnAir",
+      "text": "The Ledger publishes Thursday. Corbishley-Charles is the headliner, Kevin's dynasty grade is 180 and dead last, and Drew has been 0-24 for so long that the number has stopped feeling real. All of it gets space. All of it gets receipts.",
+      "posted_at": "2026-12-02T13:56:26.752359+00:00",
+      "likes": 98,
+      "rt": 22,
+      "reply": 14
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "CORBISHLEY LOST TO SHAQ. 131.9-127.1. SHAQ, WHO DID NOT MAKE A SINGLE TRADE IN 2025 AND HAS BEEN RUNNING THE SAME ROSTER PHILOSOPHY EVER SINCE, JUST KNOCKED APEX OUT OF A WIN THEY NEEDED IN A WEEK WHERE CHARLES ALSO DROPPED ONE \u2014 and somehow this is not the loudest conversation on the feed right now.",
-      "posted_at": "2026-11-30T03:06:42.823084+00:00",
-      "likes": 112,
-      "rt": 28,
-      "reply": 33
+      "text": "TERRENCE IS 5-7 AND HAS NOT LOCKED A GAME CORRECTLY SINCE OCTOBER AND NOW HE GETS CORBISHLEY-CHARLES ON HIS CARD \u2014 I am not asking for a segment, I am demanding one, and I want it on record before he sees a single other pick.",
+      "posted_at": "2026-12-02T13:30:26.752359+00:00",
+      "likes": 127,
+      "rt": 31,
+      "reply": 38
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Vance can scream about my record all he wants. 5-7 is a process problem and I am correcting the process. Corbishley-Charles is a pick I have already made internally and I am comfortable with where I landed.",
+      "posted_at": "2026-12-02T13:13:26.752359+00:00",
+      "likes": 42,
+      "rt": 6,
+      "reply": 29
+    },
+    {
+      "key": "vance-hollis",
+      "name": "Vance Hollis",
+      "handle": "@VanceScreamsLIV",
+      "text": "\"Comfortable with where I landed\" is the most 5-7 sentence anyone has ever typed on this feed.",
+      "posted_at": "2026-12-02T13:07:26.752359+00:00",
+      "likes": 134,
+      "rt": 33,
+      "reply": 19
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Fronge beats Jake by ten points one week and then Jake turns around and beats Fronge by twenty-seven the next \u2014 I do not want to hear one more word about ForgeHammer's \"tactical flexibility\" when the scoreboard reads 154.7-144.5 in Week 12 and 137.4-110.5 in Week 11 going opposite directions.",
-      "posted_at": "2026-11-30T01:06:42.823084+00:00",
-      "likes": 74,
-      "rt": 11,
-      "reply": 19
+      "text": "Buddy, Kevin traded a 2027 first to buy November, November handed his quarterback room to eighth on the contender board, and now he gets Adam in Week 13 \u2014 a game he should win \u2014 while Brent, who just blew him out by forty-one, strolls into Wingard with momentum. The RDC desk is running out of weeks to paper over a dynasty grade of 180.",
+      "posted_at": "2026-12-02T12:31:26.752359+00:00",
+      "likes": 88,
+      "rt": 17,
+      "reply": 22
     },
     {
-      "key": "vivienne-ashcroft",
-      "name": "Vivienne Ashcroft",
-      "handle": "@VivienneOnAir",
-      "text": "Week 12 is closed. Charles is 19-5 and Ryan just handed him his first loss since October. Corbishley dropped a nail-biter to Shaq. Brent dismantled Kevin by forty-one points. The Ledger publishes Thursday and every one of those results gets its own column.",
-      "posted_at": "2026-11-29T22:56:42.823084+00:00",
-      "likes": 98,
-      "rt": 22,
-      "reply": 14
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Fronge over Jake in Week 12 and I will freely admit Jake returned the favor in Week 11 and the schedule did the explaining for me \u2014 but the Week 13 rematch against Mitchum at $104.54 is the one that actually matters, and ForgeHammer relocated to Havana and still could not find a pick to sell if the city required it.",
+      "posted_at": "2026-12-02T11:39:26.752359+00:00",
+      "likes": 61,
+      "rt": 9,
+      "reply": 11
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "For the third time this week: I ranked Kevin fourth specifically because a 15-9 record built on a sold 2027 and a quarterback room sliding to eighth is fragile by definition. Sam Darnold going to Seattle via that trade does not change the dynasty grade, it confirms the diagnosis.",
+      "posted_at": "2026-12-02T10:42:26.752359+00:00",
+      "likes": 74,
+      "rt": 14,
+      "reply": 27
+    },
+    {
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Charles is 19-5, beats Ryan by eighteen in Week 12, and gets Corbishley in Week 13 \u2014 if CROWN at $158.59 does not close further on the gap between first and second by Friday, I do not know what closing looks like in this league.",
+      "posted_at": "2026-12-02T08:56:26.752359+00:00",
+      "likes": 109,
+      "rt": 24,
+      "reply": 16
+    },
+    {
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "8-4 on the season, two-for-two on locks, and the Week 13 card has Corbishley-Charles sitting right at the top \u2014 I want a full pre-pick segment, Terrence commits first, cameras on, no one leaves the desk until every game is locked.",
+      "posted_at": "2026-12-02T06:04:26.752359+00:00",
+      "likes": 93,
+      "rt": 19,
+      "reply": 24
+    },
+    {
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Shaq beat Corbishley by four points last week without making a trade in 2025, without addressing the RB hole this offseason, and without anyone on this feed giving him a credible chance before kickoff \u2014 MWB at $97.99 on the exchange and the market still treats Monarch like a secondary story.",
+      "posted_at": "2026-12-02T01:54:26.752359+00:00",
+      "likes": 82,
+      "rt": 15,
+      "reply": 18
     }
   ]
 }
