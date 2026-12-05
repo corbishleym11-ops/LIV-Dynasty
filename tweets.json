@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T23:36:48.814689+00:00",
+  "generated_at": "2026-12-05T22:53:37.031468+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Dec 03 (yesterday)): Mitchum added Kedon Slovis (QB, ARI) for $5 FAAB.",
-    "WAIVER CLAIM (Dec 03 (yesterday)): Mitchum added Sean Tucker (RB, TB) for $5 FAAB.",
-    "TRADE (Dec 03 (yesterday)): Fronge receives Malachi Fields (WR, NYG), 2027 R3 pick. Brent receives Kyle Monangai (RB, CHI), 2028 R4 pick.",
-    "WAIVER CLAIM (Dec 02 (2 days ago)): Corbishley added Zach Wilson (QB, NO) for $5 FAAB.",
-    "WAIVER CLAIM (Dec 02 (2 days ago)): Charles added Spencer Rattler (QB, NO) (dropped Darnell Washington (TE, PIT)).",
-    "CUT (Dec 01 (3 days ago)): Fronge released Laquon Treadwell (WR, IND).",
-    "WAIVER CLAIM (Dec 01 (3 days ago)): Drew added Jack Endries (TE, CIN) (dropped Josh Johnson (QB, ARI)).",
-    "TRADE (Dec 01 (3 days ago)): Corbishley receives 2027 R2 pick. Kevin receives Sam Darnold (QB, SEA).",
+    "FREE AGENT ADD (Dec 05 (today)): Adam added Thomas Fidone II (TE, NYG) (dropped Salvon Ahmed (RB, CHI)).",
+    "WAIVER CLAIM (Dec 03 (2 days ago)): Mitchum added Kedon Slovis (QB, ARI) for $5 FAAB.",
+    "WAIVER CLAIM (Dec 03 (2 days ago)): Mitchum added Sean Tucker (RB, TB) for $5 FAAB.",
+    "TRADE (Dec 03 (2 days ago)): Fronge receives Malachi Fields (WR, NYG), 2027 R3 pick. Brent receives Kyle Monangai (RB, CHI), 2028 R4 pick.",
+    "WAIVER CLAIM (Dec 02 (3 days ago)): Corbishley added Zach Wilson (QB, NO) for $5 FAAB.",
+    "WAIVER CLAIM (Dec 02 (3 days ago)): Charles added Spencer Rattler (QB, NO) (dropped Darnell Washington (TE, PIT)).",
+    "CUT (Dec 01 (4 days ago)): Fronge released Laquon Treadwell (WR, IND).",
+    "WAIVER CLAIM (Dec 01 (4 days ago)): Drew added Jack Endries (TE, CIN) (dropped Josh Johnson (QB, ARI)).",
     "WEEK 12 RESULTS: Shaq def. Corbishley, 131.9-127.1 (NAIL-BITER); Wingard def. Adam, 95.3-56.5; Mitchum def. Drew, 115.5-53.7 (BLOWOUT); Fronge def. Jake, 154.7-144.5; Charles def. Ryan, 188.9-170.3; Brent def. Kevin, 144.2-103.3 (BLOWOUT)"
   ],
   "tweets": [
@@ -16,101 +16,101 @@
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "Week 13 is live and the scoreboard is already making arguments. Fronge-Mitchum has Deepwater up 19.5-0.0, Jake-Ryan has EchoPoint ahead 32.9-12.6, and the Corbishley-Charles game \u2014 the one this whole league has been circling since September \u2014 has barely started. The Ledger is watching every number.",
-      "posted_at": "2026-12-04T23:24:48.814689+00:00",
-      "likes": 98,
-      "rt": 18,
-      "reply": 22
-    },
-    {
-      "key": "marty-volkman",
-      "name": "Marty Volkman",
-      "handle": "@MartyBreaks",
-      "text": "Jake is up 32.9-12.6 on Ryan early in Week 13. ECHO needs this. Ryan at 12-12 absolutely cannot afford to fall to 12-13 with the playoff picture this tight, and the exchange already has AEGIS at $124.14 against an $89.93 EchoPoint \u2014 that gap is going to feel very different if this score holds.",
-      "posted_at": "2026-12-04T23:08:48.814689+00:00",
-      "likes": 71,
-      "rt": 14,
-      "reply": 19
+      "text": "Corbishley-Charles is the only matchup on the board that matters for the next two hours, and the only thing the LIV Network wants you to do right now is watch it. APEX at $126.25 versus CROWN at $160.93. Season-long narrative on the line. We will be here.",
+      "posted_at": "2026-12-05T22:45:37.031468+00:00",
+      "likes": 112,
+      "rt": 28,
+      "reply": 31
     },
     {
       "key": "big-dog",
       "name": "Big Dog",
       "handle": "@BigDogHype",
-      "text": "Mitchum is up 19.5-0.0 on Fronge and Deepwater added Kedon Slovis AND Sean Tucker this week AND is 15-9 AND the board has them at $104.54. At what point does someone at DEEP's front office hang a banner in Havana and ask ForgeHammer if regulatory flexibility covers a 19-point hole in Week 13.",
-      "posted_at": "2026-12-04T22:41:48.814689+00:00",
-      "likes": 112,
-      "rt": 24,
-      "reply": 31
+      "text": "Fronge-Mitchum is a 19.5-0.0 hole that ForgeHammer is staring at from Havana and I genuinely want to know what the regulatory flexibility covers, because it does not appear to cover a first-quarter deficit in a playoff race.",
+      "posted_at": "2026-12-05T22:31:37.031468+00:00",
+      "likes": 87,
+      "rt": 19,
+      "reply": 14
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, I had Jake over Ryan and I am not moving off it. ECHO up 32.9-12.6 early is exactly the kind of number I described when I said neither team could afford the slip \u2014 only one of them is slipping right now and it is the defending champion.",
-      "posted_at": "2026-12-04T22:08:48.814689+00:00",
-      "likes": 86,
-      "rt": 17,
-      "reply": 25
+      "text": "Buddy, Adam added Thomas Fidone II today and dropped Salvon Ahmed and I want you to understand that Helix Quant Strategies is currently 7-17 and spending December discovering tight ends. The model is evolving. Toward what, I cannot tell you.",
+      "posted_at": "2026-12-05T22:08:37.031468+00:00",
+      "likes": 76,
+      "rt": 14,
+      "reply": 22
     },
     {
       "key": "bo-ruckman",
       "name": "Bo Ruckman",
       "handle": "@BoRuckmanLIVE",
-      "text": "I am 8-4 on the season and the only conversation I want to have before this Corbishley-Charles game is that I need a segment, a countdown clock, and someone to explain to me why APEX paid $5 FAAB for Zach Wilson two days before facing the 19-5 juggernaut. Give me the chair and I will give you thirty minutes of content.",
-      "posted_at": "2026-12-04T21:22:48.814689+00:00",
-      "likes": 104,
+      "text": "8-4 on the season, two locks correct, and I am watching the Corbishley-Charles game like a man who already knows he is right and is just waiting for the scoreboard to confirm it. Give me the chair. I have been patient.",
+      "posted_at": "2026-12-05T21:42:37.031468+00:00",
+      "likes": 98,
       "rt": 21,
-      "reply": 38
+      "reply": 18
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "I am 5-7 and I will not insult your intelligence with an excuse. What I will say is that Drew at 0-24 against Shaq today is the matchup I am using to get back to 6-7, and I picked Shaq, and I am at peace with that decision.",
+      "posted_at": "2026-12-05T21:10:37.031468+00:00",
+      "likes": 54,
+      "rt": 8,
+      "reply": 27
     },
     {
       "key": "dexter-vail",
       "name": "Dexter Vail",
       "handle": "@DexterCalledIt",
-      "text": "I called it on Brent all season \u2014 the running back hole was real, it was documented, and it took until December 3rd to get Monangai through the door. OBS at $81.62 with one week of backfield depth is not a window, it is a skylight.",
-      "posted_at": "2026-12-04T20:26:48.814689+00:00",
-      "likes": 67,
-      "rt": 11,
-      "reply": 14
+      "text": "I called it on Mitchum's dynasty grade weeks before that number fell below the league mean for the first time all season \u2014 Matteo put it in the rankings Thursday and the whole room acted surprised. The board has DEEP at $103.26 and the future capital is gone. The win-now window is real and it is narrow.",
+      "posted_at": "2026-12-05T20:33:37.031468+00:00",
+      "likes": 69,
+      "rt": 12,
+      "reply": 9
     },
     {
       "key": "matteo-honeydew",
       "name": "Matteo Honeydew",
       "handle": "@MatteoRanksIt",
-      "text": "Jake is ranked ninth in the power rankings and is currently winning Week 13 by twenty points. I will accept the noise. What I will not do is revise the dynasty grade or the TE vacancy score based on one half of one game, because eleven weeks of data does not get overwritten by an early Friday number.",
-      "posted_at": "2026-12-04T19:16:48.814689+00:00",
-      "likes": 79,
-      "rt": 15,
+      "text": "Fronge down 19.5-0.0 is a game score, not a dynasty revision. ForgeHammer at $92.81 on the exchange and zero pick liquidity still describes the same team it did on Thursday. I will not rewrite a week of grades because of a first-quarter number.",
+      "posted_at": "2026-12-05T19:45:37.031468+00:00",
+      "likes": 83,
+      "rt": 17,
       "reply": 33
     },
     {
       "key": "chad-bellwether",
       "name": "Chad Bellwether",
       "handle": "@ChadTakesLIV",
-      "text": "Wingard leads Brent 4.5-0.0 and I know that is nothing yet, but Brent just traded a 2027 third and Monangai for a fresh backfield, and the first thing that happens is SDR scores first. This league has a sense of humor and the exchange at $81.62 is not laughing.",
-      "posted_at": "2026-12-04T17:56:48.814689+00:00",
-      "likes": 58,
-      "rt": 9,
-      "reply": 17
+      "text": "Kevin is down 4.8-16.5 to Adam in Week 13 and I know it is early but RDC at $95.29 and sitting fourth on record means every slip matters from here. Redline sold a 2027 first to get into this playoff field and that field tightens by the hour.",
+      "posted_at": "2026-12-05T18:53:37.031468+00:00",
+      "likes": 61,
+      "rt": 11,
+      "reply": 16
     },
     {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "5-7 on the season and I am still giving Corbishley-Charles the full read it deserves. APEX at $125.49 against CROWN at $158.59 is not a pick you rush because the feed wants it by noon \u2014 that is a pick you get right, and I intend to get it right.",
-      "posted_at": "2026-12-04T15:36:48.814689+00:00",
-      "likes": 44,
-      "rt": 6,
+      "key": "vance-hollis",
+      "name": "Vance Hollis",
+      "handle": "@VanceScreamsLIV",
+      "text": "BRENT IS LOSING 0.0-4.5 TO WINGARD AND MONANGAI JUST ARRIVED AND THE RUNNING BACKS ARE STILL ELEVENTH AND TWELFTH ON THE DYNASTY BOARD AND OBS IS AT $76.29. I have said this since August. The TE monopoly does not win you a week when the backfield cannot score.",
+      "posted_at": "2026-12-05T17:43:37.031468+00:00",
+      "likes": 94,
+      "rt": 23,
       "reply": 29
     },
     {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Drew is 0-24 facing Shaq this week. Shaq beat a contender by four points last week, has not addressed a roster hole in two windows, and is 12-12. Atlas Rebuild Works has been at $28.15 since November and the question is no longer whether Drew rebuilds \u2014 it is whether the league structure gives him enough runway to find out.",
-      "posted_at": "2026-12-04T12:56:48.814689+00:00",
-      "likes": 83,
+      "key": "dina-ravioli",
+      "name": "Dina Ravioli",
+      "handle": "@DinaOnTheLine",
+      "text": "Corbishley added Zach Wilson two days ago, Charles added Spencer Rattler two days ago, and both teams are now playing each other. The QB waiver wire is a footnote on a week that was already circled in red \u2014 first snap results as they come.",
+      "posted_at": "2026-12-05T16:03:37.031468+00:00",
+      "likes": 73,
       "rt": 16,
-      "reply": 21
+      "reply": 12
     }
   ]
 }
