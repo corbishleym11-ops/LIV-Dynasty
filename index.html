@@ -108,14 +108,38 @@
   </div>
   <div class="card g1">
     <div class="draft-note">
-      Order is set by <strong>maximum points for</strong> &mdash; every point a roster could have scored
-      with its optimal lineup &mdash; not points actually scored. Losing on purpose does not move a desk
-      up this board. Lowest max PF drafts first; linear order, four rounds. A pick in gold has changed
-      hands, and <em>via</em> names the desk whose slot it is.
+      The five desks that <strong>miss the playoff field</strong> take 1.01 through 1.05 outright. The
+      seven that make it follow at 1.06. Inside each block the order is <strong>maximum points for</strong>
+      &mdash; every point a roster could have scored with its optimal lineup, not points actually scored
+      &mdash; lowest first, so losing on purpose moves nobody up this board. Linear order, four rounds. A
+      pick in gold has changed hands, and <em>via</em> names the desk whose slot it is.
     </div>
     <div class="draft-order-strip" id="draft-order-strip"></div>
     <div class="pick-rounds" id="draft-rounds"></div>
     <div class="draft-holdings" id="draft-holdings"></div>
+  </div>
+
+  <!-- DRAFT LOTTERY -->
+  <div class="sec-head">
+    <div class="sec-title">2027 Draft Lottery</div>
+    <div class="sec-line"></div>
+    <div class="sec-tag" id="lotto-status">WAITING ON BOARD…</div>
+  </div>
+  <div class="card g1">
+    <div class="draft-note">
+      The top slot goes to a weighted draw between the five desks that missed the field. Odds attach to the
+      <strong>draft slot</strong>, not the record &mdash; a desk cannot buy better odds by losing games, only
+      by failing to score with the roster it has. One winner is drawn for the <em>1.01</em>; the other four
+      slide down in their existing order. Picks follow their slot, so a desk holding someone else&rsquo;s
+      first moves with it.
+    </div>
+    <div class="lotto-odds" id="lotto-odds"></div>
+    <div class="lotto-actions">
+      <button class="lotto-btn primary" id="lotto-run">Run the lottery</button>
+      <button class="lotto-btn" id="lotto-sim">Simulate 10,000 draws</button>
+      <button class="lotto-btn ghost" id="lotto-reset">Reset</button>
+    </div>
+    <div class="lotto-result" id="lotto-result"></div>
   </div>
 
   <!-- LIVE MATCHUPS -->
@@ -254,6 +278,9 @@ async function buildMatchups() {
 
 const DRAFT_SEASON = '2027';
 const DRAFT_ROUNDS = 4;
+const PLAYOFF_TEAMS = 7;                        // five desks miss, and they take 1.01-1.05
+const LOTTERY_ODDS  = [66, 16, 10, 7, 1];       // by DRAFT SLOT, not by record — keeps it tank-proof
+let   LOTTERY_SLOTS = [];                       // filled by buildDraftBoard()
 
 async function buildDraftBoard() {
   const statusEl = document.getElementById('draft-status');
@@ -263,14 +290,29 @@ async function buildDraftBoard() {
     if (!rosters || !rosters.length) throw new Error('no rosters returned');
 
     const dec = (a, b) => (a || 0) + ((b || 0) / 100);
-    // Draft order = max points for, ascending. `ppts` is Sleeper's "points possible":
-    // what the roster would have scored with its optimal lineup every week.
-    const order = rosters.map(r => ({
+    const desks = rosters.map(r => ({
       rid:   r.roster_id,
       owner: ROSTER_TO_OWNER[r.roster_id] || ('Roster ' + r.roster_id),
+      wins:  r.settings.wins,
       rec:   `${r.settings.wins}-${r.settings.losses}`,
+      pf:    +dec(r.settings.fpts, r.settings.fpts_decimal).toFixed(2),
       max:   +dec(r.settings.ppts, r.settings.ppts_decimal).toFixed(2)
-    })).sort((a, b) => a.max - b.max);
+    }));
+
+    // Seeding: wins, then points for — the field takes PLAYOFF_TEAMS.
+    const seeded = desks.slice().sort((a, b) => b.wins - a.wins || b.pf - a.pf);
+    const inField = new Set(seeded.slice(0, PLAYOFF_TEAMS).map(d => d.rid));
+    desks.forEach(d => { d.out = !inField.has(d.rid); });
+
+    // Two blocks. The desks that miss take 1.01 through 1.05 outright; the field
+    // follows. Inside each block it is still lowest max points for first, so no
+    // desk climbs the board by losing on purpose.
+    const byMax = a => a.slice().sort((x, y) => x.max - y.max);
+    const missed = byMax(desks.filter(d => d.out));
+    const made   = byMax(desks.filter(d => !d.out));
+    const order  = missed.concat(made);
+    LOTTERY_SLOTS = missed.map((d, i) => ({ owner: d.owner, rid: d.rid, max: d.max,
+                                            rec: d.rec, slot: i + 1, odds: LOTTERY_ODDS[i] || 0 }));
 
     // roster_id + round -> who owns that pick now (absent = still with the original desk)
     const moved = {};
@@ -282,7 +324,7 @@ async function buildDraftBoard() {
 
     // slim legend: the order and the number that set it
     document.getElementById('draft-order-strip').innerHTML =
-      order.map((t, i) => `<span class="draft-chip"><b>${i + 1}</b>${t.owner}<i>${t.max.toFixed(2)}</i></span>`).join('');
+      order.map((t, i) => `<span class="draft-chip${t.out ? ' lotto' : ''}"><b>${i + 1}</b>${t.owner}<i>${t.max.toFixed(2)}</i></span>`).join('');
 
     // the board itself — one column per round, picks as 1.01, 1.02, …
     wrapEl.innerHTML = rounds.map(rd => `
@@ -330,9 +372,94 @@ async function buildDraftBoard() {
   }
 }
 
+function lottoOdds() {
+  const el = document.getElementById('lotto-odds');
+  if (!LOTTERY_SLOTS.length) { el.innerHTML = ''; return; }
+  el.innerHTML = LOTTERY_SLOTS.map(t => `
+    <div class="lotto-team" data-owner="${t.owner}">
+      <span class="lotto-slot">1.${String(t.slot).padStart(2, '0')}</span>
+      <span class="lotto-owner">${t.owner}</span>
+      <span class="lotto-rec">${t.rec} · ${t.max.toFixed(2)} max PF</span>
+      <span class="lotto-pct">${t.odds}%</span>
+      <span class="lotto-bar"><i style="width:${t.odds}%"></i></span>
+    </div>`).join('');
+}
+
+// One weighted draw for the 1.01. Everybody else keeps their relative order behind it.
+function drawOnce() {
+  const total = LOTTERY_SLOTS.reduce((a, t) => a + t.odds, 0);
+  let r = Math.random() * total;
+  for (const t of LOTTERY_SLOTS) { r -= t.odds; if (r <= 0) return t; }
+  return LOTTERY_SLOTS[LOTTERY_SLOTS.length - 1];
+}
+
+function runLottery() {
+  if (!LOTTERY_SLOTS.length) return;
+  const winner = drawOnce();
+  const rest   = LOTTERY_SLOTS.filter(t => t !== winner);
+  const final  = [winner].concat(rest);
+  const moved  = final.map((t, i) => ({ t, from: t.slot, to: i + 1 }));
+  document.getElementById('lotto-result').innerHTML = `
+    <div class="lotto-winner">
+      <span class="lotto-winner-tag">1.01</span>
+      <span class="lotto-winner-name">${winner.owner}</span>
+      <span class="lotto-winner-odds">won from the ${ord(winner.slot)} slot at ${winner.odds}%</span>
+    </div>
+    <div class="lotto-board">
+      ${moved.map(m => {
+        const d = m.from - m.to;
+        const tag = d > 0 ? `<i class="up">▲${d}</i>` : d < 0 ? `<i class="down">▼${-d}</i>` : '<i>—</i>';
+        return `<div class="lotto-row${m.to === 1 ? ' won' : ''}">
+          <span class="pick-no">1.${String(m.to).padStart(2, '0')}</span>
+          <span class="pick-team">${m.t.owner}</span>
+          ${tag}
+        </div>`;
+      }).join('')}
+    </div>
+    <div class="lotto-foot">One draw. Refresh or run it again for another.</div>`;
+}
+
+function simulate(n) {
+  if (!LOTTERY_SLOTS.length) return;
+  const hits = {}; LOTTERY_SLOTS.forEach(t => hits[t.owner] = 0);
+  for (let i = 0; i < n; i++) hits[drawOnce().owner]++;
+  document.getElementById('lotto-result').innerHTML = `
+    <div class="lotto-simhead">${n.toLocaleString()} draws — how often each desk landed the 1.01</div>
+    <div class="lotto-board">
+      ${LOTTERY_SLOTS.map(t => {
+        const pct = hits[t.owner] / n * 100;
+        return `<div class="lotto-row">
+          <span class="pick-no">1.${String(t.slot).padStart(2, '0')}</span>
+          <span class="pick-team">${t.owner}</span>
+          <span class="lotto-simpct">${pct.toFixed(2)}%</span>
+          <span class="lotto-simexp">expected ${t.odds}%</span>
+        </div>`;
+      }).join('')}
+    </div>
+    <div class="lotto-foot">Empirical frequency converges on the published odds.</div>`;
+}
+
+function ord(n) { return n + (['th','st','nd','rd'][n % 10] || 'th'); }
+
+function initLottery() {
+  lottoOdds();
+  const st = document.getElementById('lotto-status');
+  if (LOTTERY_SLOTS.length) {
+    st.textContent = LOTTERY_SLOTS.length + ' DESKS · ' + LOTTERY_ODDS.slice(0, LOTTERY_SLOTS.length).join('/') + '%';
+    st.style.color = 'var(--gold)'; st.style.borderColor = 'var(--gold-dim)';
+  } else {
+    st.textContent = 'BOARD UNAVAILABLE'; st.style.color = 'var(--red)';
+  }
+  document.getElementById('lotto-run').addEventListener('click', runLottery);
+  document.getElementById('lotto-sim').addEventListener('click', () => simulate(10000));
+  document.getElementById('lotto-reset').addEventListener('click', () => {
+    document.getElementById('lotto-result').innerHTML = '';
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initCommon();
-  buildDraftBoard();
+  buildDraftBoard().then(initLottery);
   buildMatchups();
   buildRankings();
 });

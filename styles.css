@@ -739,5 +739,66 @@ footer {
   grid-column: 1 / -1; font-family: var(--mono); font-size: 9.5px;
   color: var(--dim); letter-spacing: .3px;
 }
+/* ── draft lottery ── */
+.draft-chip.lotto { border-color: var(--gold-dim); background: rgba(255,200,64,.07); }
+.lotto-odds { display: grid; gap: 7px; margin-bottom: 16px; }
+.lotto-team {
+  display: grid; grid-template-columns: 46px 1fr auto 52px; gap: 10px; align-items: center;
+  background: var(--bg2); border: 1px solid var(--border); border-left: 2px solid var(--gold-dim);
+  border-radius: 5px; padding: 9px 12px; position: relative;
+}
+.lotto-slot { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--gold); }
+.lotto-owner { font-size: 13px; font-weight: 600; color: var(--text); }
+.lotto-rec { font-family: var(--mono); font-size: 10px; color: var(--muted); }
+.lotto-pct {
+  font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--gold);
+  text-align: right; font-variant-numeric: tabular-nums;
+}
+.lotto-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: transparent; }
+.lotto-bar i { display: block; height: 100%; background: var(--gold); opacity: .55; }
+.lotto-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
+.lotto-btn {
+  font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .02em;
+  cursor: pointer; border-radius: 5px; padding: 10px 16px;
+  background: var(--card2); color: var(--text); border: 1px solid var(--border2);
+  transition: border-color .12s, color .12s;
+}
+.lotto-btn:hover { border-color: var(--gold-dim); color: var(--gold); }
+.lotto-btn.primary { background: var(--gold); color: #120d00; border-color: var(--gold); }
+.lotto-btn.primary:hover { opacity: .88; color: #120d00; }
+.lotto-btn.ghost { color: var(--muted); }
+.lotto-result:empty { display: none; }
+.lotto-result { margin-top: 16px; }
+.lotto-winner {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px;
+  background: rgba(255,200,64,.08); border: 1px solid var(--gold-dim);
+  border-radius: 6px; padding: 14px 16px; margin-bottom: 12px;
+}
+.lotto-winner-tag { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--gold); }
+.lotto-winner-name { font-size: 20px; font-weight: 700; color: var(--text); letter-spacing: -.01em; }
+.lotto-winner-odds { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.lotto-simhead {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 10px;
+}
+.lotto-board { display: grid; gap: 5px; }
+.lotto-row {
+  display: grid; grid-template-columns: 46px 1fr auto auto; gap: 10px; align-items: center;
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 5px; padding: 8px 12px;
+}
+.lotto-row.won { border-color: var(--gold-dim); background: rgba(255,200,64,.06); }
+.lotto-row i { font-family: var(--mono); font-size: 10.5px; font-style: normal; color: var(--dim); }
+.lotto-row i.up { color: var(--green); } .lotto-row i.down { color: var(--red); }
+.lotto-simpct {
+  font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.lotto-simexp { font-family: var(--mono); font-size: 10px; color: var(--muted); }
+.lotto-foot { font-size: 11px; color: var(--muted); margin-top: 10px; }
+@media (max-width: 520px) {
+  .lotto-team { grid-template-columns: 42px 1fr 48px; }
+  .lotto-rec { display: none; }
+}
+
 @media (max-width: 900px) { .pick-rounds { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .pick-rounds { grid-template-columns: 1fr; } }
