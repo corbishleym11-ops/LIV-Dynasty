@@ -74,7 +74,7 @@ function buildLeagueSummary() {
   const capLeader = [...TEAMS].sort((a,b) => b.cap - a.cap)[0];
   const biggestRiser = [...TEAMS].sort((a,b) => b.pct - a.pct)[0];
   const biggestFaller = [...TEAMS].sort((a,b) => a.pct - b.pct)[0];
-  const dynastyLeader = [...TEAMS].sort((a,b) => (b.qb+b.rb+b.wr+b.te+b.pick) - (a.qb+a.rb+a.wr+a.te+a.pick))[0];
+  const dynastyLeader = [...TEAMS].sort((a,b) => b.dynIdx - a.dynIdx)[0];
   const avgPrice = (TEAMS.reduce((s,t) => s + t.price26, 0) / TEAMS.length).toFixed(2);
   const risers = TEAMS.filter(t => t.change > 0);
   const fallers = TEAMS.filter(t => t.change < 0);
@@ -85,7 +85,7 @@ function buildLeagueSummary() {
     { eyebrow: 'Market Cap Leader', value: capLeader.owner, sub: '$' + capLeader.cap.toLocaleString(), color: 'var(--blue)', badge: capLeader.ticker },
     { eyebrow: 'Biggest Riser', value: biggestRiser.owner, sub: biggestRiser.team, color: 'var(--green)', badge: '+' + biggestRiser.pct.toFixed(2) + '%' },
     { eyebrow: 'Biggest Faller', value: biggestFaller.owner, sub: biggestFaller.team, color: 'var(--red)', badge: biggestFaller.pct.toFixed(2) + '%' },
-    { eyebrow: 'Dynasty Leader', value: dynastyLeader.owner, sub: 'Roster score ' + (dynastyLeader.qb+dynastyLeader.rb+dynastyLeader.wr+dynastyLeader.te+dynastyLeader.pick), color: 'var(--purple)', badge: dynastyLeader.ticker },
+    { eyebrow: 'Dynasty Leader', value: dynastyLeader.owner, sub: 'Dynasty value ' + dynastyLeader.dynIdx.toFixed(1), color: 'var(--purple)', badge: dynastyLeader.ticker },
     { eyebrow: 'League Avg Price', value: '$' + avgPrice, sub: risers.length + ' risers · ' + fallers.length + ' fallers', color: 'var(--text)', badge: null },
   ];
 

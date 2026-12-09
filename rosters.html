@@ -93,12 +93,12 @@ function buildPosHeatmap() {
     if (val >= 25) return 'var(--gold)';
     return 'var(--red)';
   }
-  const sorted = [...TEAMS].sort((a,b) => (b.qb+b.rb+b.wr+b.te+b.pick)-(a.qb+a.rb+a.wr+a.te+a.pick));
+  const sorted = [...TEAMS].sort((a,b) => b.dynIdx - a.dynIdx);
   document.getElementById('pos-heatmap-wrap').innerHTML = `
     <table class="pos-heatmap">
       <thead><tr><th>Owner</th><th>QB</th><th>RB</th><th>WR</th><th>TE</th><th>PICK</th><th>TOTAL</th></tr></thead>
       <tbody>${sorted.map(t => {
-        const total = t.qb+t.rb+t.wr+t.te+t.pick;
+        const total = t.dynIdx;
         return `<tr>
           <td>${ownerLink(t.owner)}</td>
           <td style="background:${cellColor(t.qb)};color:${textColor(t.qb)}">${t.qb} ${posMove(t.owner,'qb')}</td>

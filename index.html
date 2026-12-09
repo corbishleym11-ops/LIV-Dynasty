@@ -134,6 +134,7 @@
       first moves with it.
     </div>
     <div class="lotto-odds" id="lotto-odds"></div>
+    <div class="lotto-holders" id="lotto-holders"></div>
     <div class="lotto-actions">
       <button class="lotto-btn primary" id="lotto-run">Run the lottery</button>
       <button class="lotto-btn" id="lotto-sim">Simulate 10,000 draws</button>
@@ -311,14 +312,15 @@ async function buildDraftBoard() {
     const missed = byMax(desks.filter(d => d.out));
     const made   = byMax(desks.filter(d => !d.out));
     const order  = missed.concat(made);
-    LOTTERY_SLOTS = missed.map((d, i) => ({ owner: d.owner, rid: d.rid, max: d.max,
-                                            rec: d.rec, slot: i + 1, odds: LOTTERY_ODDS[i] || 0 }));
 
     // roster_id + round -> who owns that pick now (absent = still with the original desk)
     const moved = {};
     (picks || []).filter(p => String(p.season) === DRAFT_SEASON)
       .forEach(p => { moved[`${p.roster_id}-${p.round}`] = ROSTER_TO_OWNER[p.owner_id]; });
     const ownerOf = (rid, rd) => moved[`${rid}-${rd}`] || ROSTER_TO_OWNER[rid];
+    LOTTERY_SLOTS = missed.map((d, i) => ({ owner: d.owner, rid: d.rid, max: d.max,
+                                            rec: d.rec, slot: i + 1, odds: LOTTERY_ODDS[i] || 0,
+                                            holder: ownerOf(d.rid, 1) }));
 
     const rounds = Array.from({ length: DRAFT_ROUNDS }, (_, i) => i + 1);
 
@@ -375,14 +377,25 @@ async function buildDraftBoard() {
 function lottoOdds() {
   const el = document.getElementById('lotto-odds');
   if (!LOTTERY_SLOTS.length) { el.innerHTML = ''; return; }
-  el.innerHTML = LOTTERY_SLOTS.map(t => `
-    <div class="lotto-team" data-owner="${t.owner}">
+  el.innerHTML = LOTTERY_SLOTS.map(t => {
+    const traded = t.holder !== t.owner;
+    return `
+    <div class="lotto-team${traded ? ' traded' : ''}" data-owner="${t.owner}">
       <span class="lotto-slot">1.${String(t.slot).padStart(2, '0')}</span>
-      <span class="lotto-owner">${t.owner}</span>
+      <span class="lotto-owner">${t.holder}${traded ? `<i>via ${t.owner}</i>` : ''}</span>
       <span class="lotto-rec">${t.rec} · ${t.max.toFixed(2)} max PF</span>
       <span class="lotto-pct">${t.odds}%</span>
       <span class="lotto-bar"><i style="width:${t.odds}%"></i></span>
-    </div>`).join('');
+    </div>`; }).join('');
+  // a desk can hold more than one slot, so the real odds belong to the pick holder
+  const byHolder = {};
+  LOTTERY_SLOTS.forEach(t => { byHolder[t.holder] = (byHolder[t.holder] || 0) + t.odds; });
+  const multi = Object.entries(byHolder).sort((a, b) => b[1] - a[1]);
+  document.getElementById('lotto-holders').innerHTML =
+    '<div class="lotto-simhead">Odds of landing the 1.01, by the desk that owns the pick</div>' +
+    '<div class="lotto-holderrow">' + multi.map(([o, p]) =>
+      `<span class="lotto-chip${LOTTERY_SLOTS.filter(t => t.holder === o).length > 1 ? ' stacked' : ''}">
+         <b>${p}%</b>${o}</span>`).join('') + '</div>';
 }
 
 // One weighted draw for the 1.01. Everybody else keeps their relative order behind it.
@@ -402,8 +415,8 @@ function runLottery() {
   document.getElementById('lotto-result').innerHTML = `
     <div class="lotto-winner">
       <span class="lotto-winner-tag">1.01</span>
-      <span class="lotto-winner-name">${winner.owner}</span>
-      <span class="lotto-winner-odds">won from the ${ord(winner.slot)} slot at ${winner.odds}%</span>
+      <span class="lotto-winner-name">${winner.holder}</span>
+      <span class="lotto-winner-odds">won the ${ord(winner.slot)} slot at ${winner.odds}%${winner.holder !== winner.owner ? ' — ' + winner.owner + '\u2019s pick' : ''}</span>
     </div>
     <div class="lotto-board">
       ${moved.map(m => {
@@ -411,7 +424,7 @@ function runLottery() {
         const tag = d > 0 ? `<i class="up">▲${d}</i>` : d < 0 ? `<i class="down">▼${-d}</i>` : '<i>—</i>';
         return `<div class="lotto-row${m.to === 1 ? ' won' : ''}">
           <span class="pick-no">1.${String(m.to).padStart(2, '0')}</span>
-          <span class="pick-team">${m.t.owner}</span>
+          <span class="pick-team">${m.t.holder}${m.t.holder !== m.t.owner ? ' <i>via ' + m.t.owner + '</i>' : ''}</span>
           ${tag}
         </div>`;
       }).join('')}
@@ -421,16 +434,16 @@ function runLottery() {
 
 function simulate(n) {
   if (!LOTTERY_SLOTS.length) return;
-  const hits = {}; LOTTERY_SLOTS.forEach(t => hits[t.owner] = 0);
-  for (let i = 0; i < n; i++) hits[drawOnce().owner]++;
+  const hits = {}; LOTTERY_SLOTS.forEach(t => hits[t.slot] = 0);
+  for (let i = 0; i < n; i++) hits[drawOnce().slot]++;
   document.getElementById('lotto-result').innerHTML = `
     <div class="lotto-simhead">${n.toLocaleString()} draws — how often each desk landed the 1.01</div>
     <div class="lotto-board">
       ${LOTTERY_SLOTS.map(t => {
-        const pct = hits[t.owner] / n * 100;
+        const pct = hits[t.slot] / n * 100;
         return `<div class="lotto-row">
           <span class="pick-no">1.${String(t.slot).padStart(2, '0')}</span>
-          <span class="pick-team">${t.owner}</span>
+          <span class="pick-team">${t.holder}${t.holder !== t.owner ? ' <i>via ' + t.owner + '</i>' : ''}</span>
           <span class="lotto-simpct">${pct.toFixed(2)}%</span>
           <span class="lotto-simexp">expected ${t.odds}%</span>
         </div>`;
