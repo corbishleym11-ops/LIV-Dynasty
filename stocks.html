@@ -286,7 +286,12 @@ function buildQuadrant() {
   const caps = {};
   capList.forEach(c => { caps[c.key] = c; });
 
+  // Dots are obstacles too: a label must not be drawn across another desk's mark.
   const placed = capList.map(c => c.box);
+  rows.forEach(r => {
+    const px = sx(r.dyn), py = sy(r.con) + (r.nudge || 0);
+    placed.push({ x0:px-9, x1:px+9, y0:py-9, y1:py+9 });
+  });
   rows.slice()
       .sort((a, b) => (b.dyn + b.con) - (a.dyn + a.con))   // biggest desks get first refusal
       .forEach(r => {
