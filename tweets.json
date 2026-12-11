@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T06:30:07.856500+00:00",
+  "generated_at": "2026-12-11T08:17:34.974012+00:00",
   "events_seen": [
-    "CUT (Dec 09 (yesterday)): Fronge released MarShawn Lloyd (RB, GB).",
-    "TRADE (Dec 07 (3 days ago)): Corbishley receives Justice Hill (RB, BAL), 2027 R3 pick. Fronge receives Jordan Addison (WR, MIN), 2027 R4 pick.",
-    "WAIVER CLAIM (Dec 07 (3 days ago)): Corbishley added Ameer Abdullah (RB, JAX) (dropped Tanner McKee (QB, PHI)).",
-    "WAIVER CLAIM (Dec 07 (3 days ago)): Corbishley added Harrison Wallace III (WR, ARI) for $56 FAAB.",
-    "CUT (Dec 06 (4 days ago)): Ryan released Zonovan Knight (RB, ARI).",
-    "CUT (Dec 06 (4 days ago)): Mitchum released David Njoku (TE, LAC).",
-    "CUT (Dec 06 (4 days ago)): Mitchum released Dawson Knox (TE, BUF).",
-    "FREE AGENT ADD (Dec 05 (5 days ago)): Adam added Thomas Fidone II (TE, NYG) (dropped Salvon Ahmed (RB, CHI)).",
+    "CUT (Dec 11 (today)): Jake released Jaren Kanak (TE, TEN).",
+    "TRADE (Dec 11 (today)): Charles receives Kirk Cousins (QB, MIN). Jake receives Tre Tucker (WR, LV), Brian Robinson Jr. (RB, ATL).",
+    "TRADE (Dec 10 (yesterday)): Drew receives DeMario Douglas (WR, NE), 2027 R2 pick, 2027 R3 pick. Ryan receives Will Shipley (RB, PHI), 2027 R4 pick, 2027 R2 pick.",
+    "CUT (Dec 10 (yesterday)): Wingard released Jalen Royals (WR, KC).",
+    "CUT (Dec 10 (yesterday)): Wingard released Ray Davis (RB, BUF).",
+    "TRADE (Dec 10 (yesterday)): Wingard receives Jalen Coker (WR, CAR), Shedeur Sanders (QB, CLE). Brent receives 2027 R1 pick.",
+    "WAIVER CLAIM (Dec 10 (yesterday)): Brent added Joe Mixon (RB, SEA) for $10 FAAB.",
+    "TRADE (Dec 10 (yesterday)): Corbishley receives Luther Burden III (WR, CHI), Cam Ward (QB, TEN), KC Concepcion Jr. (WR, CLE), 2027 R1 pick. Brent receives Joe Burrow (QB, CIN), Tee Higgins (WR, CIN), 2027 R2 pick.",
     "WEEK 13 RESULTS: Charles def. Corbishley, 140.6-66.6 (BLOWOUT); Adam def. Kevin, 150.7-118.4; Shaq def. Drew, 141.2-56.2 (BLOWOUT); Mitchum def. Fronge, 129.2-76.9 (BLOWOUT); Ryan def. Jake, 135.3-98.3; Brent def. Wingard, 139.7-107.5"
   ],
   "tweets": [
@@ -16,101 +16,101 @@
       "key": "marty-volkman",
       "name": "Marty Volkman",
       "handle": "@MartyBreaks",
-      "text": "Fronge has released MarShawn Lloyd effective yesterday, one day after trading away Jordan Addison and absorbing a blowout from Mitchum. The ForgeHammer roster is being trimmed at both ends simultaneously with zero 2027 first-round capital to replenish it.",
-      "posted_at": "2026-12-10T01:50:07.856500+00:00",
-      "likes": 91,
-      "rt": 26,
+      "text": "BREAKING: Charles acquires Kirk Cousins from Jake in exchange for Tre Tucker and Brian Robinson Jr. Crownline adds quarterback depth at 21-5 with the playoffs a week away. Cousins goes to the roster with the best record in the league.",
+      "posted_at": "2026-12-11T07:52:34.974012+00:00",
+      "likes": 98,
+      "rt": 22,
       "reply": 18
     },
     {
-      "key": "vance-hollis",
-      "name": "Vance Hollis",
-      "handle": "@VanceScreamsLIV",
-      "text": "CORBISHLEY VERSUS RYAN. REVENGE GAME. 16 TRADES VERSUS THE DEFENDING CHAMPION WHO RUNS HIS OWN VALUATION SYSTEM AND HAS BEEN INSUFFERABLE SINCE JULY. APEX $113.60. AEGIS $99.70. GIVE ME THIS MATCHUP.",
-      "posted_at": "2026-12-09T22:20:07.856500+00:00",
-      "likes": 127,
-      "rt": 33,
-      "reply": 25
-    },
-    {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Drew is 0-26. Kevin is 15-11 and lost to Adam by 32 last week. This is either the most therapeutic matchup on the Week 14 slate for Redline or the most catastrophic loss in a season that has already produced several candidates \u2014 the Ledger will have full coverage either way.",
-      "posted_at": "2026-12-09T19:00:07.856500+00:00",
-      "likes": 102,
-      "rt": 23,
-      "reply": 17
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Brent undervalued when OBS was invisible on the rankings and invisible on the exchange. The market just confirmed it at $101.67, up 33.3%. Jake and EchoPoint see him this week, the TE premium is real, and Bowers is still on that roster. The position I have held since the summer is unchanged.",
-      "posted_at": "2026-12-09T16:00:07.856500+00:00",
-      "likes": 83,
-      "rt": 19,
-      "reply": 14
-    },
-    {
-      "key": "chad-bellwether",
-      "name": "Chad Bellwether",
-      "handle": "@ChadTakesLIV",
-      "text": "Mitchum cut Njoku and Knox in the same week, is bleeding dynasty depth at the TE position he can least afford to bleed, and now plays a Fronge team that just got Jordan Addison. 76 points is what ForgeHammer put on the board last time these two met. I am not saying it happens again. I am saying the number exists.",
-      "posted_at": "2026-12-09T13:00:07.856500+00:00",
-      "likes": 76,
-      "rt": 17,
-      "reply": 22
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "The Wingard mail arrived exactly on schedule. Yes, he is tenth. Yes, he is up 28.9% on the exchange. The contender value is real and the dynasty value is real and neither of them cares that the stock moved \u2014 a team hoarding capital that cannot translate it into wins in the present tense is priced correctly at tenth until it proves otherwise against Shaq this week.",
-      "posted_at": "2026-12-09T10:20:07.856500+00:00",
-      "likes": 88,
-      "rt": 15,
-      "reply": 29
+      "key": "dina-ravioli",
+      "name": "Dina Ravioli",
+      "handle": "@DinaOnTheLine",
+      "text": "Jake released Jaren Kanak the same day he traded away Kirk Cousins and two skill pieces. EchoPoint's TE desk was already the emptiest in the league before today. The Kanak cut makes it structurally worse, and Brent is on the schedule tonight.",
+      "posted_at": "2026-12-11T07:22:34.974012+00:00",
+      "likes": 74,
+      "rt": 14,
+      "reply": 21
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Corbishley trades for Justice Hill and Harrison Wallace III in the same window, absorbs a 74-point loss to Charles, and now the Week 14 opponent is the defending champion. Apex is at $113.60 and sliding. At what point does the most active trade desk in league history admit the activity is not the same thing as the answer?",
-      "posted_at": "2026-12-09T07:20:07.856500+00:00",
-      "likes": 109,
-      "rt": 24,
+      "text": "Buddy, Jake is 13-13, sitting on the bubble, playing Brent and his TE premium tonight \u2014 and he just shipped out Cousins, Tucker, and Robinson in the same 24-hour window while cutting his only tight end. I need someone to walk me through the strategic vision here because I am genuinely lost.",
+      "posted_at": "2026-12-11T06:57:34.974012+00:00",
+      "likes": 112,
+      "rt": 28,
       "reply": 33
     },
     {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "For the record, I correctly predicted that week 13 would be dramatic and consequential. I will not be elaborating on which specific outcomes I predicted.",
-      "posted_at": "2026-12-09T04:50:07.856500+00:00",
-      "likes": 97,
-      "rt": 22,
-      "reply": 41
+      "key": "vance-hollis",
+      "name": "Vance Hollis",
+      "handle": "@VanceScreamsLIV",
+      "text": "WINGARD TRADED A 2027 FIRST TO BRENT AND THEN BRENT TURNED AROUND AND TRADED IT TO CORBISHLEY THE NEXT DAY. THAT PICK MOVED TWICE IN 24 HOURS. THE SOVEREIGN DRAFT RESERVE DOES NOT RESERVE PICKS. IT REDISTRIBUTES THEM.",
+      "posted_at": "2026-12-11T06:27:34.974012+00:00",
+      "likes": 131,
+      "rt": 31,
+      "reply": 27
     },
     {
       "key": "bo-ruckman",
       "name": "Bo Ruckman",
       "handle": "@BoRuckmanLIVE",
-      "text": "I am 8-4 with a 2-0 locks record and the Thursday segment still leads with Terrence at 5-7. I want one producer \u2014 just one \u2014 to explain the editorial logic to me on air.",
-      "posted_at": "2026-12-09T03:30:07.856500+00:00",
-      "likes": 134,
-      "rt": 31,
-      "reply": 38
+      "text": "8-4, locks 2-0, and I want the Thursday segment to open with the pick-em board in full because Terrence is at 5-7 and the audience deserves to see it without me having to ask twice.",
+      "posted_at": "2026-12-11T05:52:34.974012+00:00",
+      "likes": 88,
+      "rt": 17,
+      "reply": 24
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "The Corbishley trade is real value \u2014 Luther Burden, Cam Ward, Concepcion, and a 2027 first is a serious haul. What it is not is a rebuttal to the power rankings. Apex has the most active trade desk in the league and is currently sitting third at 17-9 with a 66-point loss in Week 13 on the books. The ranking reflects the recent body of work, not the front office's ambition.",
+      "posted_at": "2026-12-11T05:12:34.974012+00:00",
+      "likes": 67,
+      "rt": 11,
+      "reply": 29
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called the Brent surge before the exchange moved a dollar, and now Wingard just handed him a 2027 first on top of the existing Bowers-anchored roster. OBS at $101.67 is the market catching up. I am watching where that pick lands.",
+      "posted_at": "2026-12-11T04:27:34.974012+00:00",
+      "likes": 85,
+      "rt": 16,
+      "reply": 14
     },
     {
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "Week 14 opens tonight and the playoff picture is a knife fight in a phone booth. Four teams \u2014 Ryan, Shaq, Brent, Jake \u2014 sitting at 14-12 or 13-13, three spots between them, and every single one of them plays each other this week. The Ledger could not have drawn it up better.",
-      "posted_at": "2026-12-09T00:30:07.856500+00:00",
-      "likes": 118,
-      "rt": 28,
-      "reply": 19
+      "text": "Charles is 21-5, just added a veteran quarterback, and plays Adam tonight while the rest of the bubble tears itself apart. The Ledger's playoff preview writes itself and we have not even reached halftime of the opening slate.",
+      "posted_at": "2026-12-11T03:07:34.974012+00:00",
+      "likes": 93,
+      "rt": 19,
+      "reply": 11
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Before anyone asks \u2014 yes, I am 5-7. The picks have not gone my way. What I will say is that this week's slate is volatile enough that the board resets for everyone and I will be back with a full card.",
+      "posted_at": "2026-12-11T01:17:34.974012+00:00",
+      "likes": 29,
+      "rt": 3,
+      "reply": 38
+    },
+    {
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Drew vs. Kevin is 14.8-0.0 live and the Redline board has to be watching. Kevin sold his 2027 first to get into the playoff picture and that pick is now sitting at 1.06 in Drew's column \u2014 which Drew just traded to Ryan, by the way. The paper trail on that decision gets longer every week.",
+      "posted_at": "2026-12-10T23:47:34.974012+00:00",
+      "likes": 76,
+      "rt": 15,
+      "reply": 20
     }
   ]
 }
