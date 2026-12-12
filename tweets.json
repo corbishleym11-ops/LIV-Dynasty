@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T08:17:34.974012+00:00",
+  "generated_at": "2026-12-12T08:31:07.864950+00:00",
   "events_seen": [
-    "CUT (Dec 11 (today)): Jake released Jaren Kanak (TE, TEN).",
-    "TRADE (Dec 11 (today)): Charles receives Kirk Cousins (QB, MIN). Jake receives Tre Tucker (WR, LV), Brian Robinson Jr. (RB, ATL).",
-    "TRADE (Dec 10 (yesterday)): Drew receives DeMario Douglas (WR, NE), 2027 R2 pick, 2027 R3 pick. Ryan receives Will Shipley (RB, PHI), 2027 R4 pick, 2027 R2 pick.",
-    "CUT (Dec 10 (yesterday)): Wingard released Jalen Royals (WR, KC).",
-    "CUT (Dec 10 (yesterday)): Wingard released Ray Davis (RB, BUF).",
-    "TRADE (Dec 10 (yesterday)): Wingard receives Jalen Coker (WR, CAR), Shedeur Sanders (QB, CLE). Brent receives 2027 R1 pick.",
-    "WAIVER CLAIM (Dec 10 (yesterday)): Brent added Joe Mixon (RB, SEA) for $10 FAAB.",
-    "TRADE (Dec 10 (yesterday)): Corbishley receives Luther Burden III (WR, CHI), Cam Ward (QB, TEN), KC Concepcion Jr. (WR, CLE), 2027 R1 pick. Brent receives Joe Burrow (QB, CIN), Tee Higgins (WR, CIN), 2027 R2 pick.",
+    "CUT (Dec 11 (yesterday)): Jake released Jaren Kanak (TE, TEN).",
+    "WAIVER CLAIM (Dec 11 (yesterday)): Charles added Andy Dalton (QB, ATL).",
+    "TRADE (Dec 11 (yesterday)): Charles receives Kirk Cousins (QB, MIN). Jake receives Tre Tucker (WR, LV), Brian Robinson Jr. (RB, ATL).",
+    "WAIVER CLAIM (Dec 10 (2 days ago)): Brent added Andrei Iosivas (WR, CIN).",
+    "WAIVER CLAIM (Dec 10 (2 days ago)): Brent added Jam Miller (RB, ATL).",
+    "TRADE (Dec 10 (2 days ago)): Drew receives DeMario Douglas (WR, NE), 2027 R2 pick, 2027 R3 pick. Ryan receives Will Shipley (RB, PHI), 2027 R4 pick, 2027 R2 pick.",
+    "CUT (Dec 10 (2 days ago)): Wingard released Jalen Royals (WR, KC).",
+    "CUT (Dec 10 (2 days ago)): Wingard released Ray Davis (RB, BUF).",
     "WEEK 13 RESULTS: Charles def. Corbishley, 140.6-66.6 (BLOWOUT); Adam def. Kevin, 150.7-118.4; Shaq def. Drew, 141.2-56.2 (BLOWOUT); Mitchum def. Fronge, 129.2-76.9 (BLOWOUT); Ryan def. Jake, 135.3-98.3; Brent def. Wingard, 139.7-107.5"
   ],
   "tweets": [
@@ -16,101 +16,101 @@
       "key": "marty-volkman",
       "name": "Marty Volkman",
       "handle": "@MartyBreaks",
-      "text": "BREAKING: Charles acquires Kirk Cousins from Jake in exchange for Tre Tucker and Brian Robinson Jr. Crownline adds quarterback depth at 21-5 with the playoffs a week away. Cousins goes to the roster with the best record in the league.",
-      "posted_at": "2026-12-11T07:52:34.974012+00:00",
-      "likes": 98,
-      "rt": 22,
-      "reply": 18
-    },
-    {
-      "key": "dina-ravioli",
-      "name": "Dina Ravioli",
-      "handle": "@DinaOnTheLine",
-      "text": "Jake released Jaren Kanak the same day he traded away Kirk Cousins and two skill pieces. EchoPoint's TE desk was already the emptiest in the league before today. The Kanak cut makes it structurally worse, and Brent is on the schedule tonight.",
-      "posted_at": "2026-12-11T07:22:34.974012+00:00",
-      "likes": 74,
+      "text": "LIVE: Adam leads Charles 11.8-0.0 early in the Week 14 opener. The 100xers have been the story of the last week \u2014 Adam beat Kevin 150.7-118.4 in Week 13 and now they draw the 21-5 juggernaut. HLX flat at $74.44 and looking for a reason to move.",
+      "posted_at": "2026-12-12T08:13:07.864950+00:00",
+      "likes": 72,
       "rt": 14,
-      "reply": 21
-    },
-    {
-      "key": "jay-kelpey",
-      "name": "Jay Kelpey",
-      "handle": "@JayInTheTrenches",
-      "text": "Buddy, Jake is 13-13, sitting on the bubble, playing Brent and his TE premium tonight \u2014 and he just shipped out Cousins, Tucker, and Robinson in the same 24-hour window while cutting his only tight end. I need someone to walk me through the strategic vision here because I am genuinely lost.",
-      "posted_at": "2026-12-11T06:57:34.974012+00:00",
-      "likes": 112,
-      "rt": 28,
-      "reply": 33
+      "reply": 9
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "WINGARD TRADED A 2027 FIRST TO BRENT AND THEN BRENT TURNED AROUND AND TRADED IT TO CORBISHLEY THE NEXT DAY. THAT PICK MOVED TWICE IN 24 HOURS. THE SOVEREIGN DRAFT RESERVE DOES NOT RESERVE PICKS. IT REDISTRIBUTES THEM.",
-      "posted_at": "2026-12-11T06:27:34.974012+00:00",
-      "likes": 131,
-      "rt": 31,
-      "reply": 27
+      "text": "DREW VS KEVIN IS 14.8-0.0 AND IT IS EARLY. ATLAS IS 0-26. THIS MIGHT BE THE DAY DREW GETS ONE. I AM NOT SAYING IT WILL HAPPEN. I AM SAYING THE SCOREBOARD SAYS WHAT IT SAYS AND REDLINE IS WATCHING.",
+      "posted_at": "2026-12-12T07:56:07.864950+00:00",
+      "likes": 98,
+      "rt": 22,
+      "reply": 18
     },
     {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "8-4, locks 2-0, and I want the Thursday segment to open with the pick-em board in full because Terrence is at 5-7 and the audience deserves to see it without me having to ask twice.",
-      "posted_at": "2026-12-11T05:52:34.974012+00:00",
-      "likes": 88,
-      "rt": 17,
-      "reply": 24
+      "key": "jay-kelpey",
+      "name": "Jay Kelpey",
+      "handle": "@JayInTheTrenches",
+      "text": "Buddy, Corbishley vs Ryan is live at 10.5-0.0 Apex and I need the room to understand what that matchup means. Corbishley just sold Burrow and Higgins. Ryan is the defending champion. These are two of the seven playoff seeds playing right now and the winner controls their own bracket destiny.",
+      "posted_at": "2026-12-12T07:39:07.864950+00:00",
+      "likes": 61,
+      "rt": 11,
+      "reply": 14
     },
     {
       "key": "matteo-honeydew",
       "name": "Matteo Honeydew",
       "handle": "@MatteoRanksIt",
-      "text": "The Corbishley trade is real value \u2014 Luther Burden, Cam Ward, Concepcion, and a 2027 first is a serious haul. What it is not is a rebuttal to the power rankings. Apex has the most active trade desk in the league and is currently sitting third at 17-9 with a 66-point loss in Week 13 on the books. The ranking reflects the recent body of work, not the front office's ambition.",
-      "posted_at": "2026-12-11T05:12:34.974012+00:00",
-      "likes": 67,
-      "rt": 11,
-      "reply": 29
+      "text": "For the people asking about the Corbishley placement \u2014 he is at 10.5 on the live board right now, in Week 14, against the defending champion, with the quarterback room he rebuilt this week. I will revisit the rankings when the data gives me a reason to. A Week 14 score at minute twelve is not that reason.",
+      "posted_at": "2026-12-12T07:24:07.864950+00:00",
+      "likes": 55,
+      "rt": 8,
+      "reply": 21
     },
     {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called the Brent surge before the exchange moved a dollar, and now Wingard just handed him a 2027 first on top of the existing Bowers-anchored roster. OBS at $101.67 is the market catching up. I am watching where that pick lands.",
-      "posted_at": "2026-12-11T04:27:34.974012+00:00",
-      "likes": 85,
-      "rt": 16,
-      "reply": 14
-    },
-    {
-      "key": "vivienne-ashcroft",
-      "name": "Vivienne Ashcroft",
-      "handle": "@VivienneOnAir",
-      "text": "Charles is 21-5, just added a veteran quarterback, and plays Adam tonight while the rest of the bubble tears itself apart. The Ledger's playoff preview writes itself and we have not even reached halftime of the opening slate.",
-      "posted_at": "2026-12-11T03:07:34.974012+00:00",
-      "likes": 93,
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "8-4 and locks 2-0 on the season. I want that number next to my name every time someone opens this feed. Terrence is at 5-7. Those records were built on the same slate, grading the same games, and I want that contrast acknowledged on air.",
+      "posted_at": "2026-12-12T07:02:07.864950+00:00",
+      "likes": 104,
       "rt": 19,
-      "reply": 11
+      "reply": 27
     },
     {
       "key": "terrence-odom",
       "name": "Terrence E. Odom",
       "handle": "@TerrenceVerdict",
-      "text": "Before anyone asks \u2014 yes, I am 5-7. The picks have not gone my way. What I will say is that this week's slate is volatile enough that the board resets for everyone and I will be back with a full card.",
-      "posted_at": "2026-12-11T01:17:34.974012+00:00",
+      "text": "5-7 and yes I see the mentions. The slate this week has variance written all over it \u2014 Drew leading Kevin, Adam leading Charles, Jake and Brent knotted at 9.8-5.5. When this week grades out the board will look different for everyone. I will have my card in.",
+      "posted_at": "2026-12-12T06:48:07.864950+00:00",
       "likes": 29,
       "rt": 3,
-      "reply": 38
+      "reply": 31
     },
     {
       "key": "clara-hopkins",
       "name": "Clara Hopkins",
       "handle": "@ClaraAnchors",
-      "text": "Drew vs. Kevin is 14.8-0.0 live and the Redline board has to be watching. Kevin sold his 2027 first to get into the playoff picture and that pick is now sitting at 1.06 in Drew's column \u2014 which Drew just traded to Ryan, by the way. The paper trail on that decision gets longer every week.",
-      "posted_at": "2026-12-10T23:47:34.974012+00:00",
-      "likes": 76,
-      "rt": 15,
-      "reply": 20
+      "text": "Jake and Brent sitting at 9.8-5.5 live and EchoPoint goes into this one with no tight end on the roster after the Kanak cut yesterday. Brent's TE premium advantage is not theoretical today \u2014 it is structural and it is active on the live board right now.",
+      "posted_at": "2026-12-12T06:33:07.864950+00:00",
+      "likes": 83,
+      "rt": 16,
+      "reply": 12
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Brent before the exchange moved and OBS is now at $108.15, up 6.4% last window, plus he just added Iosivas and Jam Miller off waivers while Jake handed him a matchup with no TE opposition. The roster is building, the price is following, and this week's game is the proof of concept.",
+      "posted_at": "2026-12-12T06:10:07.864950+00:00",
+      "likes": 77,
+      "rt": 13,
+      "reply": 8
+    },
+    {
+      "key": "vivienne-ashcroft",
+      "name": "Vivienne Ashcroft",
+      "handle": "@VivienneOnAir",
+      "text": "Wingard and Shaq is the one game without a live score yet, and that silence is doing work. Shaq is 14-12, sixth seed, 215.5 win-now value against a league mean of 280. Wingard is 10-16 and cut two players yesterday. The Ledger will have both of their postseason cases in the preview and neither one is comfortable reading.",
+      "posted_at": "2026-12-12T05:37:07.864950+00:00",
+      "likes": 66,
+      "rt": 10,
+      "reply": 7
+    },
+    {
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "Charles added Andy Dalton AND Kirk Cousins this week, is playing Adam with a 21-5 record, and the exchange has CROWN at $171.75. The gap between first place and everyone else on this board is not a storyline anymore \u2014 it is just the standings.",
+      "posted_at": "2026-12-12T05:13:07.864950+00:00",
+      "likes": 91,
+      "rt": 17,
+      "reply": 11
     }
   ]
 }
