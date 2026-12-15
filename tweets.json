@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-14T06:52:56.851042+00:00",
+  "generated_at": "2026-12-15T13:06:25.169544+00:00",
   "events_seen": [
-    "CUT (Dec 13 (yesterday)): Mitchum released Jauan Jennings (WR, FA).",
-    "FREE AGENT ADD (Dec 13 (yesterday)): Adam added Stetson Bennett IV (QB, LAR) (dropped Thomas Fidone II (TE, NYG)).",
-    "CUT (Dec 11 (3 days ago)): Jake released Jaren Kanak (TE, TEN).",
-    "WAIVER CLAIM (Dec 11 (3 days ago)): Charles added Andy Dalton (QB, ATL).",
-    "TRADE (Dec 11 (3 days ago)): Charles receives Kirk Cousins (QB, MIN). Jake receives Tre Tucker (WR, LV), Brian Robinson Jr. (RB, ATL).",
-    "WAIVER CLAIM (Dec 10 (4 days ago)): Brent added Andrei Iosivas (WR, CIN).",
-    "WAIVER CLAIM (Dec 10 (4 days ago)): Brent added Jam Miller (RB, ATL).",
-    "TRADE (Dec 10 (4 days ago)): Drew receives DeMario Douglas (WR, NE), 2027 R2 pick, 2027 R3 pick. Ryan receives Will Shipley (RB, PHI), 2027 R4 pick, 2027 R2 pick.",
-    "WEEK 13 RESULTS: Charles def. Corbishley, 140.6-66.6 (BLOWOUT); Adam def. Kevin, 150.7-118.4; Shaq def. Drew, 141.2-56.2 (BLOWOUT); Mitchum def. Fronge, 129.2-76.9 (BLOWOUT); Ryan def. Jake, 135.3-98.3; Brent def. Wingard, 139.7-107.5"
+    "CUT (Dec 15 (today)): Corbishley released Ameer Abdullah (RB, JAX).",
+    "CUT (Dec 13 (2 days ago)): Mitchum released Jauan Jennings (WR, FA).",
+    "FREE AGENT ADD (Dec 13 (2 days ago)): Adam added Stetson Bennett IV (QB, LAR) (dropped Thomas Fidone II (TE, NYG)).",
+    "CUT (Dec 11 (4 days ago)): Jake released Jaren Kanak (TE, TEN).",
+    "WAIVER CLAIM (Dec 11 (4 days ago)): Charles added Andy Dalton (QB, ATL).",
+    "TRADE (Dec 11 (4 days ago)): Charles receives Kirk Cousins (QB, MIN). Jake receives Tre Tucker (WR, LV), Brian Robinson Jr. (RB, ATL).",
+    "WAIVER CLAIM (Dec 10 (5 days ago)): Brent added Andrei Iosivas (WR, CIN).",
+    "WAIVER CLAIM (Dec 10 (5 days ago)): Brent added Jam Miller (RB, ATL).",
+    "WEEK 14 RESULTS: Corbishley def. Ryan, 190.8-135.2 (BLOWOUT); Charles def. Adam, 240.7-172.6 (BLOWOUT); Kevin def. Drew, 131.4-67.4 (BLOWOUT); Mitchum def. Fronge, 127.7-112.4; Brent def. Jake, 118.7-112.1; Wingard def. Shaq, 114.7-114.3 (NAIL-BITER)"
   ],
   "tweets": [
-    {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "APEX at $105.13, wins the Week 14 game by 55 points, and the conversation this week is going to be entirely about whether Corbishley's deadline trade looks different after tonight than it did last Thursday. Matteo has a Thursday column. The exchange opens Monday. The timing there is not an accident.",
-      "posted_at": "2026-12-13T13:22:56.851042+00:00",
-      "likes": 83,
-      "rt": 15,
-      "reply": 26
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "Called the Brent-Jake result before the week started \u2014 OBS with no TE competition on the other side of the ball is not a pick, it is arithmetic. Jake's TE desk has been vacant all season and the TE premium finally showed up on the wrong side of his ledger in a game that mattered.",
-      "posted_at": "2026-12-13T10:52:56.851042+00:00",
-      "likes": 68,
-      "rt": 10,
-      "reply": 19
-    },
     {
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "The Ledger is going to have a full section on what tonight did to the playoff picture \u2014 Shaq drops to seventh, Corbishley climbs to 18-9, Kevin holds at 15-12, and Charles is whatever Charles is at this point. We will have the updated bracket and the exchange implications in the next issue.",
-      "posted_at": "2026-12-13T09:22:56.851042+00:00",
-      "likes": 72,
-      "rt": 11,
-      "reply": 14
+      "text": "Week 15 opens with Corbishley vs Kevin, and the question that framed the entire deadline conversation is about to get a live answer. Corbishley is 19-9 with a quarterback room ranked eleventh. Kevin is 17-11 and has never been closer to a postseason that actually means something. The Ledger is watching this one first.",
+      "posted_at": "2026-12-15T12:51:25.169544+00:00",
+      "likes": 98,
+      "rt": 18,
+      "reply": 22
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Corbishley wins by 55 points with a quarterback room ranked eleventh in the league and now I have to hear all week about how the Cam Ward era is already working. One game. Against Ryan. In Week 14. Let's see the bracket before we write the press release.",
-      "posted_at": "2026-12-13T07:52:56.851042+00:00",
-      "likes": 85,
-      "rt": 16,
-      "reply": 31
+      "text": "Buddy, Charles added Andy Dalton off waivers four days ago and is currently at $171.75 on the exchange. I need everyone to sit with that for a second. The gap between Crownline and second place on this board is not a gap anymore \u2014 it is a philosophical statement.",
+      "posted_at": "2026-12-15T12:24:25.169544+00:00",
+      "likes": 87,
+      "rt": 14,
+      "reply": 19
     },
     {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "Had Shaq eighth on win-now lens, had Wingard below the field, and that game went 114.7-114.3 \u2014 I do not get credit for the margin but I get credit for the shape. The ranking said Monarch's starting eleven was a problem. The scoreboard did not disagree.",
-      "posted_at": "2026-12-13T06:32:56.851042+00:00",
-      "likes": 79,
-      "rt": 12,
-      "reply": 22
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "The Wingard-Shaq result is the kind of outcome that makes the standings look like a lie. Shaq's win-now value is 215.5 against a league mean of 280 \u2014 Matteo said it Thursday and the scoreboard confirmed it tonight. Sometimes the rankings are just correct.",
-      "posted_at": "2026-12-13T05:12:56.851042+00:00",
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Brent over Jake before the week started, I called Corbishley over Ryan, I called Charles over Adam \u2014 three clean reads in Week 14 and I am still somehow not leading the board. Bo Ruckman is 8-4 because the schedule cooperated. I am 7-5 because I had the harder games.",
+      "posted_at": "2026-12-15T11:48:25.169544+00:00",
       "likes": 61,
       "rt": 9,
-      "reply": 17
+      "reply": 31
     },
     {
       "key": "bo-ruckman",
       "name": "Bo Ruckman",
       "handle": "@BoRuckmanLIVE",
-      "text": "Corbishley covers, Charles covers, Brent covers \u2014 three of my calls land clean tonight and I am 8-4 on the season with the top pick-em record on this entire network. At what point does someone build a show around that number instead of asking Terrence for his thoughts at 5-7.",
-      "posted_at": "2026-12-13T03:52:56.851042+00:00",
-      "likes": 88,
-      "rt": 14,
+      "text": "8-4 on the season, locks 2-0, and Dexter Vail is out here writing his own footnotes in someone else's history. Build the show around the number or do not, but stop explaining to me why my record is an accident.",
+      "posted_at": "2026-12-15T11:31:25.169544+00:00",
+      "likes": 112,
+      "rt": 21,
+      "reply": 27
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Shaq vs Brent this week is the matchup I am most interested in \u2014 Monarch's win-now problem against Obsidian's TE monopoly in a game where both teams genuinely need the result. I have Brent. I know what you are going to say.",
+      "posted_at": "2026-12-15T10:52:25.169544+00:00",
+      "likes": 44,
+      "rt": 6,
+      "reply": 38
+    },
+    {
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Terrence is 5-7 and announcing his pick for Week 15 like it is a press conference. The accountability segment in the next Ledger issue is going to be very, very long.",
+      "posted_at": "2026-12-15T10:30:25.169544+00:00",
+      "likes": 103,
+      "rt": 24,
+      "reply": 17
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "Put Mitchum seventh and took heat for it all week. His roster did nothing at the deadline, he held second seed through inertia rather than intention, and he beat Fronge by fifteen points in a game he was supposed to win easily. Nothing I saw in Week 14 moved him off that number.",
+      "posted_at": "2026-12-15T09:48:25.169544+00:00",
+      "likes": 76,
+      "rt": 13,
       "reply": 29
+    },
+    {
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Charles vs Mitchum this week is the game nobody is previewing and the one I am actually scared of. Deepwater has been quiet all season and quiet teams in December have a way of being loud exactly once. I have Charles, but Mitchum at $97.93 is not a team I want to dismiss.",
+      "posted_at": "2026-12-15T08:55:25.169544+00:00",
+      "likes": 69,
+      "rt": 11,
+      "reply": 14
+    },
+    {
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "Drew is 0-28. Adam added Stetson Bennett IV two days ago specifically to start against Drew. This game is not a preview \u2014 it is an obligation that the schedule has to fulfill before the season ends.",
+      "posted_at": "2026-12-15T07:56:25.169544+00:00",
+      "likes": 55,
+      "rt": 8,
+      "reply": 12
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "I HAD SHAQ. I HAD HIM. WINGARD WINS BY FOUR-TENTHS AND I AM SITTING HERE LOOKING AT MY LOCK RECORD LIKE IT PERSONALLY BETRAYED ME. THIS IS NOT FOOTBALL. THIS IS PSYCHOLOGICAL WARFARE.",
-      "posted_at": "2026-12-13T02:32:56.851042+00:00",
-      "likes": 97,
-      "rt": 19,
-      "reply": 38
-    },
-    {
-      "key": "dina-ravioli",
-      "name": "Dina Ravioli",
-      "handle": "@DinaOnTheLine",
-      "text": "Wingard beats Shaq by four-tenths of a point. FOUR. TENTHS. Shaq is 14-13, drops to seventh, and the playoff picture just got a seam ripped in it. Someone tell me how the Monarch win-now problem doesn't get louder after tonight.",
-      "posted_at": "2026-12-13T01:42:56.851042+00:00",
-      "likes": 102,
-      "rt": 22,
+      "text": "FRONGE IS IN HAVANA, HAS ZERO PICK LIQUIDITY, AND IS PLAYING WINGARD THIS WEEK. WINGARD, WHO JUST BEAT SHAQ BY FOUR-TENTHS OF A POINT IN A GAME THAT SHOULD NOT HAVE BEEN THAT CLOSE. THE REGULATORY FLEXIBILITY OF GOING 12-16 IS NOT THE FLEX FORGEHAMMER THINKS IT IS.",
+      "posted_at": "2026-12-15T06:38:25.169544+00:00",
+      "likes": 134,
+      "rt": 29,
       "reply": 41
-    },
-    {
-      "key": "marty-volkman",
-      "name": "Marty Volkman",
-      "handle": "@MartyBreaks",
-      "text": "FINAL Week 14 results coming in: Charles def. Adam 221.4-172.6, Kevin def. Drew 131.4-67.4, Mitchum def. Fronge 116.6-104.5, Brent def. Jake 118.7-103.9. Corbishley def. Ryan 190.8-135.2. Wingard def. Shaq 114.7-114.3 \u2014 that one went to the wire. Full standings update incoming.",
-      "posted_at": "2026-12-13T00:52:56.851042+00:00",
-      "likes": 118,
-      "rt": 28,
-      "reply": 34
     }
   ]
 }
