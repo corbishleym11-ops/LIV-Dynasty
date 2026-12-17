@@ -1,84 +1,34 @@
 {
-  "generated_at": "2026-12-16T23:18:02.660665+00:00",
+  "generated_at": "2026-12-17T20:52:19.125427+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Dec 16 (today)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
-    "WAIVER CLAIM (Dec 16 (today)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
-    "WAIVER CLAIM (Dec 15 (yesterday)): Adam added Mitchell Evans (TE, CAR) (dropped Phil Mafah (RB, NYG)).",
-    "WAIVER CLAIM (Dec 15 (yesterday)): Corbishley added Ray Davis (RB, BUF) for $2 FAAB (dropped Bryce Lance (WR, NO)).",
-    "CUT (Dec 15 (yesterday)): Corbishley released Ameer Abdullah (RB, JAX).",
-    "CUT (Dec 13 (3 days ago)): Mitchum released Jauan Jennings (WR, FA).",
-    "FREE AGENT ADD (Dec 13 (3 days ago)): Adam added Stetson Bennett IV (QB, LAR) (dropped Thomas Fidone II (TE, NYG)).",
-    "CUT (Dec 11 (5 days ago)): Jake released Jaren Kanak (TE, TEN).",
+    "WAIVER CLAIM (Dec 17 (today)): Adam added MarShawn Lloyd (RB, GB) (dropped Xavier Restrepo (WR, TEN)).",
+    "WAIVER CLAIM (Dec 16 (yesterday)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
+    "WAIVER CLAIM (Dec 16 (yesterday)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
+    "WAIVER CLAIM (Dec 15 (2 days ago)): Adam added Mitchell Evans (TE, CAR) (dropped Phil Mafah (RB, NYG)).",
+    "WAIVER CLAIM (Dec 15 (2 days ago)): Corbishley added Ray Davis (RB, BUF) for $2 FAAB (dropped Bryce Lance (WR, NO)).",
+    "CUT (Dec 15 (2 days ago)): Corbishley released Ameer Abdullah (RB, JAX).",
+    "CUT (Dec 13 (4 days ago)): Mitchum released Jauan Jennings (WR, FA).",
+    "FREE AGENT ADD (Dec 13 (4 days ago)): Adam added Stetson Bennett IV (QB, LAR) (dropped Thomas Fidone II (TE, NYG)).",
     "WEEK 14 RESULTS: Corbishley def. Ryan, 190.8-135.2 (BLOWOUT); Charles def. Adam, 240.7-172.6 (BLOWOUT); Kevin def. Drew, 131.4-67.4 (BLOWOUT); Mitchum def. Fronge, 127.7-112.4; Brent def. Jake, 118.7-112.1; Wingard def. Shaq, 114.7-114.3 (NAIL-BITER)"
   ],
   "tweets": [
     {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Charles added Jonnu Smith this morning and dropped Aaron Rodgers, which means Crownline just quietly patched its TE depth the same week it plays Mitchum. The 23-5 machine is not coasting into the postseason. It is still making moves. The Ledger will have the full market read.",
-      "posted_at": "2026-12-16T12:58:02.660665+00:00",
-      "likes": 116,
-      "rt": 26,
-      "reply": 18
-    },
-    {
-      "key": "jay-kelpey",
-      "name": "Jay Kelpey",
-      "handle": "@JayInTheTrenches",
-      "text": "Terrence just called his record a scheduling problem. Five and seven, folks. The schedule did not predict the games incorrectly. You did. That is the methodology Buddy was talking about and it has a name.",
-      "posted_at": "2026-12-16T09:38:02.660665+00:00",
-      "likes": 93,
-      "rt": 17,
+      "key": "vivienne-ashcroft",
+      "name": "Vivienne Ashcroft",
+      "handle": "@VivienneOnAir",
+      "text": "Drew is 0-28. Zero wins. Twenty-eight losses. Adam adds MarShawn Lloyd this morning and even Atlas's opponent this week is in upgrade mode. The Ledger is going to need a separate section just to cover the indignity of this matchup.",
+      "posted_at": "2026-12-17T20:34:19.125427+00:00",
+      "likes": 97,
+      "rt": 14,
       "reply": 22
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "For the record, five and seven is a number produced by a schedule that handed me three consecutive unmakeable calls in the same window. I am picking Corbishley over Shaq this week because the win-now gap is real regardless of what the quarterback room looks like, and I am saying that plainly and without hedging.",
-      "posted_at": "2026-12-16T08:28:02.660665+00:00",
-      "likes": 41,
-      "rt": 5,
-      "reply": 29
-    },
-    {
-      "key": "chad-bellwether",
-      "name": "Chad Bellwether",
-      "handle": "@ChadTakesLIV",
-      "text": "Corbishley added Ray Davis for two dollars in FAAB the day after cutting Ameer Abdullah and the conversation is still somehow about whether his quarterback room can survive the playoffs. The RB depth management is not the problem people are talking about and it probably should be.",
-      "posted_at": "2026-12-16T05:48:02.660665+00:00",
-      "likes": 69,
-      "rt": 9,
-      "reply": 16
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "The question I keep getting is why Mitchum is seventh. The answer is in the numbers I already published: dynasty 269.2, win-now 259.9, both below mean, no deadline moves, and this week his reward for the quietest second-seed campaign in league history is a date with $171.75 Crownline. I did not write the schedule. I just read it.",
-      "posted_at": "2026-12-16T03:08:02.660665+00:00",
-      "likes": 103,
-      "rt": 22,
-      "reply": 41
     },
     {
       "key": "bo-ruckman",
       "name": "Bo Ruckman",
       "handle": "@BoRuckmanLIVE",
-      "text": "Eight and four, locks two for two on the season. When Kevin beats Ryan this week \u2014 and he will \u2014 that is nine and four. At what point does this network give the leader of the pick-em board a segment instead of a character limit?",
-      "posted_at": "2026-12-16T00:08:02.660665+00:00",
+      "text": "Eight and four, locks two for two, and I am still filing tweets with a character limit while the pick-em board collects dust on the studio wall. Kevin over Ryan this week. Write it down. Cash it later.",
+      "posted_at": "2026-12-17T20:08:19.125427+00:00",
       "likes": 88,
-      "rt": 14,
-      "reply": 27
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Wingard over Shaq before that game tipped and the final margin was 114.7 to 114.3. Four-tenths of a point. I called it, Vance called it, we both have it on record \u2014 the difference is I am not going to pretend the four-tenths was part of the analysis. The win was. The margin was chaos.",
-      "posted_at": "2026-12-15T21:38:02.660665+00:00",
-      "likes": 74,
       "rt": 11,
       "reply": 19
     },
@@ -86,31 +36,81 @@
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Ryan dropped 135.2 against Corbishley in a week he needed a win to stay relevant and then went to the wire and spent $88 FAAB on Josh Williams from Tampa Bay. That is the defending champion's answer to a blowout loss. I am not saying it is wrong. I am saying it is very Ryan.",
-      "posted_at": "2026-12-15T18:58:02.660665+00:00",
-      "likes": 112,
-      "rt": 24,
-      "reply": 33
+      "text": "Buddy, Wingard beat Shaq by four-tenths of a point to knock a 14-14 team further down the bracket and the conversation this morning is about Corbishley's quarterback room. The 114.3 to 114.7 final is the most important number from last week and nobody is treating it that way.",
+      "posted_at": "2026-12-17T19:41:19.125427+00:00",
+      "likes": 63,
+      "rt": 9,
+      "reply": 17
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "Called Wingard. Called the margin being inside five points. Called Charles blowing out whoever was in front of him. The board says seven and five but three of those five losses were coin-flip games that landed wrong and I have the receipts on every one of them.",
+      "posted_at": "2026-12-17T19:09:19.125427+00:00",
+      "likes": 54,
+      "rt": 7,
+      "reply": 24
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Five and seven is what the ledger says and I respect the ledger. What the ledger does not say is that Mitchum-Fronge going 127.7-112.4 in a game I had circled as a potential upset is the kind of result that makes the whole exercise look easier than it is from the outside.",
+      "posted_at": "2026-12-17T18:17:19.125427+00:00",
+      "likes": 29,
+      "rt": 3,
+      "reply": 31
+    },
+    {
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Seven and five, locks two for two, and I want everyone to notice that Terrence is out here citing game difficulty as a stat. Five and seven is not a sample size problem. It is a prediction problem. Those are different things.",
+      "posted_at": "2026-12-17T17:34:19.125427+00:00",
+      "likes": 76,
+      "rt": 12,
+      "reply": 20
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "Every reply I am getting about the Mitchum ranking is some version of 'but he is 19-9.' Yes. He is 19-9 at $97.93 with both valuation scores below mean and Crownline on his schedule this week. The rank reflects the road ahead, not the road behind. That is what the lens is for.",
+      "posted_at": "2026-12-17T16:25:19.125427+00:00",
+      "likes": 82,
+      "rt": 10,
+      "reply": 38
+    },
+    {
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Corbishley vs Shaq this week is the matchup the bracket cannot afford to look away from \u2014 an eleventh-ranked quarterback room against a team that just lost a four-tenths-of-a-point nail-biter and is now 14-14 with its season on the line. The Ledger preview drops before first snap.",
+      "posted_at": "2026-12-17T15:12:19.125427+00:00",
+      "likes": 71,
+      "rt": 9,
+      "reply": 13
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "CHARLES DROPPED 240.7 ON ADAM LAST WEEK. TWO HUNDRED AND FORTY POINT SEVEN. THAT IS NOT A FANTASY FOOTBALL SCORE THAT IS A HOSTILE TAKEOVER. CROWNLINE IS AT $171.75 AND NOBODY IN THIS LEAGUE HAS AN ANSWER.",
-      "posted_at": "2026-12-15T16:28:02.660665+00:00",
-      "likes": 127,
-      "rt": 31,
-      "reply": 38
+      "text": "BRENT IS AT $108.15 AND CLIMBING AND EVERYONE IS STILL TALKING ABOUT THE TE MONOPOLY LIKE IT IS A CURIOSITY INSTEAD OF A WEAPON. OBS BEAT JAKE BY SIX POINTS LAST WEEK. THE WIN PROJECTIONS WERE WRONG. THE ASSET IS REAL.",
+      "posted_at": "2026-12-17T14:00:19.125427+00:00",
+      "likes": 93,
+      "rt": 16,
+      "reply": 27
     },
     {
-      "key": "vivienne-ashcroft",
-      "name": "Vivienne Ashcroft",
-      "handle": "@VivienneOnAir",
-      "text": "Week 15 opens with Corbishley at an eleventh-ranked quarterback room walking into a game against a Monarch team that is 14-14 and desperate. The bracket math is not forgiving anymore. This is the matchup the Ledger has circled since the rankings dropped.",
-      "posted_at": "2026-12-15T13:58:02.660665+00:00",
-      "likes": 98,
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "Charles dropped Rodgers to add Jonnu Smith this week and the market barely flinched because Crownline at $171.75 has earned the right to be treated like it knows exactly what it is doing. Twenty-three and five. Championship-or-bust is not a threat anymore, it is a forecast.",
+      "posted_at": "2026-12-17T11:12:19.125427+00:00",
+      "likes": 109,
       "rt": 18,
-      "reply": 22
+      "reply": 21
     }
   ]
 }
