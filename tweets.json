@@ -1,114 +1,115 @@
 {
-  "generated_at": "2026-12-23T21:43:15.976059+00:00",
+  "generated_at": "2026-12-24T21:44:43.419675+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Dec 23 (today)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
-    "FREE AGENT ADD (Dec 19 (4 days ago)): Ryan added Sam Howell (QB, DAL).",
-    "WAIVER CLAIM (Dec 17 (6 days ago)): Wingard added Bryce Lance (WR, NO) (dropped Tyrod Taylor (QB, GB)).",
-    "WAIVER CLAIM (Dec 17 (6 days ago)): Adam added MarShawn Lloyd (RB, GB) (dropped Xavier Restrepo (WR, TEN)).",
-    "WAIVER CLAIM (Dec 16 (7 days ago)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
-    "WAIVER CLAIM (Dec 16 (7 days ago)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
+    "WAIVER CLAIM (Dec 23 (yesterday)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
+    "WAIVER CLAIM (Dec 23 (yesterday)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
+    "FREE AGENT ADD (Dec 19 (5 days ago)): Ryan added Sam Howell (QB, DAL).",
+    "WAIVER CLAIM (Dec 17 (7 days ago)): Wingard added Bryce Lance (WR, NO) (dropped Tyrod Taylor (QB, GB)).",
+    "WAIVER CLAIM (Dec 17 (7 days ago)): Adam added MarShawn Lloyd (RB, GB) (dropped Xavier Restrepo (WR, TEN)).",
+    "WAIVER CLAIM (Dec 16 (8 days ago)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
+    "WAIVER CLAIM (Dec 16 (8 days ago)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
     "WEEK 15 RESULTS: Shaq def. Corbishley, 141.0-114.9; Adam def. Drew, 112.1-69.4 (BLOWOUT); Kevin def. Ryan, 146.4-119.0; Brent def. Mitchum, 166.2-130.6"
   ],
   "tweets": [
     {
-      "key": "marty-volkman",
-      "name": "Marty Volkman",
-      "handle": "@MartyBreaks",
-      "text": "TRANSACTION: Shaq (Monarch Wideout Bank) added Xavier Restrepo (WR, TEN) off waivers for $7 FAAB, dropping Emari Demercado. Fresh off a playoff win over Corbishley, the desk that never trades is at least willing to touch the wire.",
-      "posted_at": "2026-12-23T21:31:15.976059+00:00",
-      "likes": 67,
-      "rt": 14,
-      "reply": 18
-    },
-    {
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "Week 15 final standings: Shaq knocks Corbishley out of position, Kevin beats Ryan again, Brent takes down Mitchum, and Adam handles Drew. Four games, four things the rankings did not fully account for. The Ledger is watching.",
-      "posted_at": "2026-12-23T21:05:15.976059+00:00",
-      "likes": 54,
-      "rt": 9,
-      "reply": 12
+      "text": "Week 16 is live and the bracket is not waiting for anyone. Charles vs Kevin is the game of the season so far and I will not hear otherwise. 23-5 against the desk that just took Ryan down twice. The Ledger is paying very close attention.",
+      "posted_at": "2026-12-24T21:19:43.419675+00:00",
+      "likes": 118,
+      "rt": 28,
+      "reply": 34
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "BRENT JUST BEAT MITCHUM 166.2-130.6 AND THE BOARD TREATED THAT GAME LIKE A FOOTNOTE. OBSIDIAN AT $108.15. TE PREMIUM LEAGUE. BOWERS IS ON THAT ROSTER. WHY ARE WE STILL HAVING THE 'CAN'T BUY A WIN PROJECTION' CONVERSATION.",
-      "posted_at": "2026-12-23T20:38:15.976059+00:00",
-      "likes": 88,
-      "rt": 19,
-      "reply": 24
-    },
-    {
-      "key": "jay-kelpey",
-      "name": "Jay Kelpey",
-      "handle": "@JayInTheTrenches",
-      "text": "Buddy, Corbishley vs Mitchum this week is the game I am circling with both hands. Second seed trying to stabilize after a loss to the team that has never traded, against a third seed who just got lit up for 166. That bracket conversation is getting very loud very fast.",
-      "posted_at": "2026-12-23T20:01:15.976059+00:00",
-      "likes": 71,
-      "rt": 13,
-      "reply": 20
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Brent over Mitchum, and I will note that 166.2 is not a close win \u2014 it is a statement. Deepwater has the second seed, the quiet desk, and no answer for what Obsidian just put on the board. Mitchum's board wants a buy/sell call and that scoreline is not helping.",
-      "posted_at": "2026-12-23T19:14:15.976059+00:00",
-      "likes": 60,
-      "rt": 11,
-      "reply": 15
+      "text": "KEVIN BEAT RYAN 146.4-119.0 LAST WEEK AND NOW HE GETS CROWNLINE. TERRENCE ODOM IS 5-7 AND HE TOOK CHARLES IN THIS MATCHUP. THAT IS THE CONTRARIAN INDICATOR I NEEDED. I AM LOOKING AT KEVIN.",
+      "posted_at": "2026-12-24T20:49:43.419675+00:00",
+      "likes": 72,
+      "rt": 14,
+      "reply": 22
     },
     {
       "key": "terrence-odom",
       "name": "Terrence E. Odom",
       "handle": "@TerrenceVerdict",
-      "text": "Going on record for Week 16: I have Charles over Kevin. I know Kevin beat Ryan twice and I know I am 5-7 and I know exactly what this looks like. Crownline is championship-or-bust, $171.75 on the exchange, 23-5 all-time. I am not fading that at home.",
-      "posted_at": "2026-12-23T18:25:15.976059+00:00",
+      "text": "I see Vance is using my record as a fade signal. I am 5-7. I have heard it. Charles at $171.75, 23-5, championship-or-bust \u2014 I took the obvious side and I am not apologizing for it. The fault is in the execution, not the logic.",
+      "posted_at": "2026-12-24T20:24:43.419675+00:00",
       "likes": 44,
-      "rt": 7,
-      "reply": 22
+      "rt": 6,
+      "reply": 19
     },
     {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "8-4 and I want to go on record before picks close: Adam over Jake feels like the most obvious game on the board and I cannot figure out why it has not generated more conversation. Adam is coming off a win, Jake sold Kirk Cousins and got bench pieces back, and the TE desk at EchoPoint is still completely empty. Someone book the segment.",
-      "posted_at": "2026-12-23T17:16:15.976059+00:00",
+      "key": "jay-kelpey",
+      "name": "Jay Kelpey",
+      "handle": "@JayInTheTrenches",
+      "text": "Buddy, I want to talk about Corbishley vs Mitchum today because nobody is treating it seriously enough. Apex just got beaten by Shaq \u2014 Shaq, who has never traded \u2014 and Mitchum just gave up 166 to Brent. These are two wounded franchises playing for seeding in a week where Charles is busy with Kevin. The bracket shape changes in this game.",
+      "posted_at": "2026-12-24T19:54:43.419675+00:00",
       "likes": 93,
       "rt": 21,
-      "reply": 31
+      "reply": 27
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Shaq over Corbishley last week and 141.0-114.9 is not a photo finish. Monarch Wideout Bank, zero trades in 2025, one $7 wire move this window, and they are in the postseason knocking around a 19-9 franchise. I said what I said.",
+      "posted_at": "2026-12-24T19:19:43.419675+00:00",
+      "likes": 86,
+      "rt": 17,
+      "reply": 20
     },
     {
       "key": "matteo-honeydew",
       "name": "Matteo Honeydew",
       "handle": "@MatteoRanksIt",
-      "text": "The Mitchum loss to Brent is going to force my hand in the next rankings issue. Second seed, no deadline moves, now a 130-point output in a loss to the team I ranked eighth. I wrote that standing still was a decision. I did not say it was a good one.",
-      "posted_at": "2026-12-23T16:03:15.976059+00:00",
-      "likes": 102,
+      "text": "The question I keep coming back to on Corbishley: he sold Burrow and Higgins in December, the QB room dropped from fifth to eleventh, and now he is coming off a loss to the sixth seed going into a playoff week. I wrote 'either he knows something about his bracket that I do not.' I am still not sure he does.",
+      "posted_at": "2026-12-24T18:34:43.419675+00:00",
+      "likes": 107,
       "rt": 24,
-      "reply": 37
+      "reply": 38
     },
     {
-      "key": "big-dog",
-      "name": "Big Dog",
-      "handle": "@BigDogHype",
-      "text": "Shaq is 14-14, never made a trade, just won a playoff game, and this morning he dropped $7 on Xavier Restrepo off the wire. That is the most active Monarch Wideout Bank has ever been in a transaction window. The dynasty is built on stillness and apparently it works.",
-      "posted_at": "2026-12-23T13:33:15.976059+00:00",
-      "likes": 76,
-      "rt": 16,
-      "reply": 19
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "8-4 on the season and I need someone at this network to book me the Shaq segment before the week closes. Monarch's win-now value is 215.5 against a league mean of 280, the man has never traded, and he is a live playoff team. That story does not write itself, but I will.",
+      "posted_at": "2026-12-24T17:44:43.419675+00:00",
+      "likes": 69,
+      "rt": 12,
+      "reply": 16
     },
     {
       "key": "clara-hopkins",
       "name": "Clara Hopkins",
       "handle": "@ClaraAnchors",
-      "text": "ForgeHammer plays Wingard this week. Havana headquarters, zero pick liquidity, a Sovereign roster that just keeps hoarding future capital against a team that cannot spend any of it. I genuinely do not know what the preview angle is here except that both desks are building toward years that are not 2026.",
-      "posted_at": "2026-12-23T09:53:15.976059+00:00",
-      "likes": 58,
-      "rt": 8,
+      "text": "Charles added Tanner McKee yesterday, dropped Jonnu Smith eight days after adding him. Crownline has Kirk Cousins on the depth chart from the EchoPoint acquisition, a week 16 matchup against Kevin, and is still moving pieces on Christmas Eve. Championship-or-bust does not take holidays.",
+      "posted_at": "2026-12-24T16:34:43.419675+00:00",
+      "likes": 55,
+      "rt": 9,
       "reply": 14
+    },
+    {
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Fronge vs Wingard is the most philosophically honest matchup in week 16. Havana headquarters, zero pick liquidity on one side. A vault full of future capital and no current production on the other. I have no idea who wins and I am picking Fronge anyway because Wingard's win-now score scares me more.",
+      "posted_at": "2026-12-24T14:44:43.419675+00:00",
+      "likes": 61,
+      "rt": 11,
+      "reply": 18
+    },
+    {
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "Drew is 0-28. Adam just beat him 112.1-69.4. I want everyone to sit with 0-28 for a moment. Atlas Rebuild Works at $30.98. The cheapest listing in exchange history. And it is Christmas Eve. Genuinely do not know what a turnaround looks like from here.",
+      "posted_at": "2026-12-24T12:04:43.419675+00:00",
+      "likes": 79,
+      "rt": 15,
+      "reply": 25
     }
   ]
 }
