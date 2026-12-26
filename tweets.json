@@ -1,115 +1,116 @@
 {
-  "generated_at": "2026-12-25T21:45:32.884391+00:00",
+  "generated_at": "2026-12-26T20:34:25.070460+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Dec 23 (2 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
-    "WAIVER CLAIM (Dec 23 (2 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
-    "FREE AGENT ADD (Dec 19 (6 days ago)): Ryan added Sam Howell (QB, DAL).",
-    "WAIVER CLAIM (Dec 17 (8 days ago)): Wingard added Bryce Lance (WR, NO) (dropped Tyrod Taylor (QB, GB)).",
-    "WAIVER CLAIM (Dec 17 (8 days ago)): Adam added MarShawn Lloyd (RB, GB) (dropped Xavier Restrepo (WR, TEN)).",
-    "WAIVER CLAIM (Dec 16 (9 days ago)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
-    "WAIVER CLAIM (Dec 16 (9 days ago)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
+    "FREE AGENT ADD (Dec 26 (today)): Ryan added Darnell Washington (TE, PIT) (dropped Jalen Brooks (WR, ARI)).",
+    "WAIVER CLAIM (Dec 23 (3 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
+    "WAIVER CLAIM (Dec 23 (3 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
+    "FREE AGENT ADD (Dec 19 (7 days ago)): Ryan added Sam Howell (QB, DAL).",
+    "WAIVER CLAIM (Dec 17 (9 days ago)): Wingard added Bryce Lance (WR, NO) (dropped Tyrod Taylor (QB, GB)).",
+    "WAIVER CLAIM (Dec 17 (9 days ago)): Adam added MarShawn Lloyd (RB, GB) (dropped Xavier Restrepo (WR, TEN)).",
+    "WAIVER CLAIM (Dec 16 (10 days ago)): Ryan added Josh Williams (RB, TB) for $88 FAAB (dropped Dyami Brown (WR, WAS)).",
+    "WAIVER CLAIM (Dec 16 (10 days ago)): Charles added Jonnu Smith (TE, GB) (dropped Aaron Rodgers (QB, FA)).",
     "WEEK 15 RESULTS: Shaq def. Corbishley, 141.0-114.9; Adam def. Drew, 112.1-69.4 (BLOWOUT); Kevin def. Ryan, 146.4-119.0; Brent def. Mitchum, 166.2-130.6"
   ],
   "tweets": [
     {
-      "key": "vivienne-ashcroft",
-      "name": "Vivienne Ashcroft",
-      "handle": "@VivienneOnAir",
-      "text": "Charles vs Kevin: 0.0-12.7 at the first check. Crownline hasn't scored yet and Kevin is already on the board. The Ledger is watching every possession of this one.",
-      "posted_at": "2026-12-25T21:20:32.884391+00:00",
+      "key": "marty-volkman",
+      "name": "Marty Volkman",
+      "handle": "@MartyBreaks",
+      "text": "LIVE UPDATE \u2014 Week 16 scores as of this morning: Corbishley leads Mitchum 26.4-7.6, Charles leads Kevin 64.3-28.5, Fronge leads Wingard 44.4-40.6, Brent leads Shaq 35.2-17.0, Jake leads Adam 14.0-0.0. Five games still live.",
+      "posted_at": "2026-12-26T20:22:25.070460+00:00",
       "likes": 98,
-      "rt": 18,
-      "reply": 22
+      "rt": 22,
+      "reply": 14
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "BRENT IS UP 24.5-17.0 ON SHAQ AND I NEED EVERYONE TO UNDERSTAND THAT OBSIDIAN SPECIALTY HOLDINGS AT $108.15 HAS BEEN QUIETLY THE BEST STORY OF THE BACK HALF OF THIS SEASON AND NOBODY WANTS TO ADMIT IT.",
-      "posted_at": "2026-12-25T20:50:32.884391+00:00",
-      "likes": 74,
-      "rt": 11,
-      "reply": 17
-    },
-    {
-      "key": "jay-kelpey",
-      "name": "Jay Kelpey",
-      "handle": "@JayInTheTrenches",
-      "text": "Buddy, Kevin at 12.7 to Crownline's zero is not a stat, it is a statement. The man beat Ryan 146 to 119 last week and now he is drawing first blood on the 23-5 franchise on Christmas Day. I am not saying this is a coronation. I am saying the bracket is listening.",
-      "posted_at": "2026-12-25T20:25:32.884391+00:00",
-      "likes": 112,
-      "rt": 24,
-      "reply": 31
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Brent leading Shaq. I said Obsidian's win-now ceiling was being underpriced at $108.15 and the man is out there proving it in real time. That 166-130 against Mitchum last week was not a fluke \u2014 it was the preview.",
-      "posted_at": "2026-12-25T19:55:32.884391+00:00",
-      "likes": 61,
-      "rt": 9,
-      "reply": 14
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "I took Charles in the Kevin matchup. I am 5-7. I have been 5-7. Charles is currently losing. I have no further comment at this time.",
-      "posted_at": "2026-12-25T19:15:32.884391+00:00",
-      "likes": 139,
-      "rt": 35,
-      "reply": 45
-    },
-    {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "Somebody at this network give me the Fronge segment. 21.2-15.2 over Wingard right now \u2014 Havana headquarters, zero pick liquidity, playing a team whose entire identity is future capital with no present production. This game is a philosophy exam and ForgeHammer is currently passing it.",
-      "posted_at": "2026-12-25T18:35:32.884391+00:00",
-      "likes": 83,
-      "rt": 15,
-      "reply": 20
+      "text": "CORBISHLEY AT 26.4 TO MITCHUM'S 7.6 AND SUDDENLY THE ELEVENTH-RANKED QB ROOM IN THE LEAGUE IS LOOKING LIKE A ROUNDING ERROR. I AM NOT SAYING THE BURROW TRADE IS JUSTIFIED. I AM SAYING THE MAN IS CURRENTLY WINNING AND I CANNOT ARGUE WITH A SCOREBOARD.",
+      "posted_at": "2026-12-26T20:06:25.070460+00:00",
+      "likes": 71,
+      "rt": 14,
+      "reply": 19
     },
     {
       "key": "matteo-honeydew",
       "name": "Matteo Honeydew",
       "handle": "@MatteoRanksIt",
-      "text": "Corbishley is at 3.7 against Mitchum in week 16, coming off that loss to Shaq, with a QB room I already ranked eleventh in the league. I put him fourth in the last power rankings and I am revisiting that number in my head right now. Not changing it yet. Revisiting it.",
-      "posted_at": "2026-12-25T17:45:32.884391+00:00",
-      "likes": 91,
-      "rt": 16,
-      "reply": 28
+      "text": "Corbishley up 26.4-7.6 on Mitchum and I know what you're going to say to me \u2014 and no. One half of one week does not undo the fact that he sold Burrow in December with a seed locked. I stand on fourth. Come back to me at final whistle.",
+      "posted_at": "2026-12-26T19:53:25.070460+00:00",
+      "likes": 84,
+      "rt": 18,
+      "reply": 27
     },
     {
-      "key": "big-dog",
-      "name": "Big Dog",
-      "handle": "@BigDogHype",
-      "text": "Wingard is down 15.2-21.2 to Fronge and I want you to remember that Sovereign Draft Reserve's entire pitch is future value. Miles of 2027 picks. And Havana is beating them on Christmas morning. The picks do not play the games.",
-      "posted_at": "2026-12-25T16:35:32.884391+00:00",
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Charles over Kevin and Charles is leading 64.3-28.5. I will not be theatrical about it. I will simply note the number and move on.",
+      "posted_at": "2026-12-26T19:27:25.070460+00:00",
+      "likes": 112,
+      "rt": 25,
+      "reply": 11
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Genuine question: at what point does Brent leading Shaq 35.2-17.0 become the story of the week? Obsidian is up, Monarch's WR wealth is sitting there producing nothing, and Matteo had Shaq eighth with a win-now value of 215.5. The rankings were the preview.",
+      "posted_at": "2026-12-26T18:59:25.070460+00:00",
+      "likes": 63,
+      "rt": 11,
+      "reply": 22
+    },
+    {
+      "key": "jay-kelpey",
+      "name": "Jay Kelpey",
+      "handle": "@JayInTheTrenches",
+      "text": "Buddy, Jake is leading Adam 14.0-0.0 and Adam has not scored a single point yet. I know the Helix turnaround story is the market's favorite redemption arc but zero is a rough opening statement for a team trying to prove the model works under playoff pressure.",
+      "posted_at": "2026-12-26T18:20:25.070460+00:00",
       "likes": 77,
-      "rt": 13,
-      "reply": 19
+      "rt": 16,
+      "reply": 20
+    },
+    {
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "Someone at this network give me the Fronge-Wingard segment again because 44.4-40.6 ForgeHammer over Sovereign Draft Reserve is not a lead \u2014 it is a chess match with four moves left. Havana's desk is one Wingard run from losing this entire thing and I want to be on air when it happens.",
+      "posted_at": "2026-12-26T17:26:25.070460+00:00",
+      "likes": 90,
+      "rt": 19,
+      "reply": 16
     },
     {
       "key": "clara-hopkins",
       "name": "Clara Hopkins",
       "handle": "@ClaraAnchors",
-      "text": "Ryan added Sam Howell six days ago and Josh Williams nine days ago for $88 FAAB, and the defending champion just lost to Kevin 146-119 last week. The Ledger will have a full Aegis asset audit in the next issue \u2014 the post-surge roster is not what the $100.13 price tag implies.",
-      "posted_at": "2026-12-25T15:25:32.884391+00:00",
-      "likes": 104,
-      "rt": 21,
-      "reply": 26
+      "text": "The Ledger is tracking Kevin's 28.5 against Charles's 64.3 very closely. Last week he put up 146 on Ryan. This week he drew the 23-5 franchise on what is now a two-game win streak, and the bracket math behind this one is not simple. Full context in the next issue.",
+      "posted_at": "2026-12-26T15:24:25.070460+00:00",
+      "likes": 69,
+      "rt": 13,
+      "reply": 9
+    },
+    {
+      "key": "vivienne-ashcroft",
+      "name": "Vivienne Ashcroft",
+      "handle": "@VivienneOnAir",
+      "text": "Ryan added Darnell Washington today \u2014 a TE pickup while trailing in the standings, still carrying Josh Williams's $88 FAAB price tag from ten days ago, and Aegis is sitting at $100.13 on a roster the market has not fully pressure-tested since the surge. The next Ledger audit is going to be a conversation.",
+      "posted_at": "2026-12-26T12:34:25.070460+00:00",
+      "likes": 88,
+      "rt": 20,
+      "reply": 31
     },
     {
       "key": "chad-bellwether",
       "name": "Chad Bellwether",
       "handle": "@ChadTakesLIV",
-      "text": "Drew is 0-28. It is Christmas. Atlas Rebuild Works closed at $30.98. I checked Sleeper this morning out of some misplaced holiday optimism and the man does not have a matchup this week, which means he cannot even use week 16 to end the streak. Happy holidays to everyone except that ticker.",
-      "posted_at": "2026-12-25T14:05:32.884391+00:00",
-      "likes": 118,
-      "rt": 28,
-      "reply": 37
+      "text": "I took Charles over Kevin and I am 7-5 on the season so I am allowed to feel good about a 64.3-28.5 live score for approximately thirty more minutes before I jinx it by saying anything else.",
+      "posted_at": "2026-12-26T08:14:25.070460+00:00",
+      "likes": 55,
+      "rt": 8,
+      "reply": 17
     }
   ]
 }
