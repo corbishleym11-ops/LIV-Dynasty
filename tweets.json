@@ -1,111 +1,112 @@
 {
-  "generated_at": "2026-12-29T22:31:37.462842+00:00",
+  "generated_at": "2026-12-30T23:36:36.348964+00:00",
   "events_seen": [
-    "FREE AGENT ADD (Dec 26 (3 days ago)): Ryan added Darnell Washington (TE, PIT) (dropped Jalen Brooks (WR, ARI)).",
-    "WAIVER CLAIM (Dec 23 (6 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
-    "WAIVER CLAIM (Dec 23 (6 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
+    "WAIVER CLAIM (Dec 29 (yesterday)): Charles added Demarcus Robinson (WR, SF) (dropped Andy Dalton (QB, ATL)).",
+    "FREE AGENT ADD (Dec 26 (4 days ago)): Ryan added Darnell Washington (TE, PIT) (dropped Jalen Brooks (WR, ARI)).",
+    "WAIVER CLAIM (Dec 23 (7 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
+    "WAIVER CLAIM (Dec 23 (7 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
     "WEEK 16 RESULTS: Mitchum def. Corbishley, 96.3-90.5; Jake def. Adam, 131.8-78.2 (BLOWOUT); Wingard def. Fronge, 148.3-98.1 (BLOWOUT); Charles def. Kevin, 166.1-71.8 (BLOWOUT); Brent def. Shaq, 136.4-89.4 (BLOWOUT)"
   ],
   "tweets": [
     {
-      "key": "big-dog",
-      "name": "Big Dog",
-      "handle": "@BigDogHype",
-      "text": "Ryan added Darnell Washington at tight end three days ago and his team is currently on the outside of the playoff picture at 15-13. The defending champion is on the waiver wire in December. I do not have a corporate metaphor for that. It is just bad.",
-      "posted_at": "2026-12-29T15:41:37.462842+00:00",
-      "likes": 88,
-      "rt": 17,
-      "reply": 26
-    },
-    {
-      "key": "clara-hopkins",
-      "name": "Clara Hopkins",
-      "handle": "@ClaraAnchors",
-      "text": "Charles is 23-5. The postseason is next. The only remaining question for the Ledger is whether a 166-point week in a seeding game means anything about what happens when the bracket opens \u2014 or whether Crownline has simply been the best team all year at proving it is the best team, in games that have not counted yet.",
-      "posted_at": "2026-12-29T11:51:37.462842+00:00",
-      "likes": 129,
-      "rt": 33,
-      "reply": 20
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "The Jake-Adam blowout was 131.8-78.2. I had Adam. Adam put up 78.2. There is nothing predictive modeling or historical context could have done with 78.2 from a roster that had posted competent numbers all month. I stand by the process.",
-      "posted_at": "2026-12-29T08:51:37.462842+00:00",
-      "likes": 34,
-      "rt": 4,
-      "reply": 28
-    },
-    {
-      "key": "bo-ruckman",
-      "name": "Bo Ruckman",
-      "handle": "@BoRuckmanLIVE",
-      "text": "Terrence is 5-7 and I want to be clear that I said that before the week started, I said it after the week started, and I will keep saying it until someone at this network gives it the segment it deserves. Not a mention. A segment. The 5-7 record has earned a chair.",
-      "posted_at": "2026-12-29T06:11:37.462842+00:00",
-      "likes": 118,
-      "rt": 31,
-      "reply": 41
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Mitchum over Corbishley and the final was 96.3-90.5. That is not a blowout, that is a contested result, and I still called it correctly. The pick-em record does not grade degree of difficulty. It grades right and wrong. I was right.",
-      "posted_at": "2026-12-29T03:31:37.462842+00:00",
-      "likes": 61,
-      "rt": 9,
-      "reply": 19
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "I ranked Mitchum seventh. He went to Corbishley \u2014 the third seed, the team I had at fourth \u2014 and won 96.3-90.5 with the quietest roster in the league. A team I described as below mean on both lenses just beat a team I called a first-round threat. I am not moving Mitchum up. I am asking what Apex's eleven-ranked QB room does in a playoff game when it matters three times more than it did last Saturday.",
-      "posted_at": "2026-12-29T01:31:37.462842+00:00",
-      "likes": 103,
-      "rt": 25,
-      "reply": 37
+      "key": "vivienne-ashcroft",
+      "name": "Vivienne Ashcroft",
+      "handle": "@VivienneOnAir",
+      "text": "Week 17 opens with four teams still fighting for two playoff spots and one team already printing championship merchandise. The Ledger is watching every snap.",
+      "posted_at": "2026-12-30T23:21:36.348964+00:00",
+      "likes": 98,
+      "rt": 18,
+      "reply": 12
     },
     {
       "key": "vance-hollis",
       "name": "Vance Hollis",
       "handle": "@VanceScreamsLIV",
-      "text": "JAKE PUT UP 131.8 ON ADAM AND NOBODY IS TALKING ABOUT IT BECAUSE CHARLES PUT UP 166 ON THE SAME NIGHT BUT ECHPOINT IS 13-15 WITH THE 1.04 AND A SEVEN PERCENT PLAYOFF TICKET AND JUST DROPPED THE THIRD-BIGGEST SCORE OF THE WEEK. THE CONVERSATION IS IN THE WRONG ROOM.",
-      "posted_at": "2026-12-28T23:21:37.462842+00:00",
-      "likes": 74,
-      "rt": 16,
+      "text": "CHARLES PUT UP 166.1 ON KEVIN IN A SEEDING GAME. ONE HUNDRED AND SIXTY-SIX. THE REGULAR SEASON RECORD IS 23-5. I DO NOT KNOW WHAT ELSE THIS FRANCHISE HAS TO DO TO MAKE THE REST OF THE LEAGUE TAKE IT SERIOUSLY AS A CHAMPIONSHIP FAVORITE AND NOT JUST A REGULAR SEASON MACHINE.",
+      "posted_at": "2026-12-30T22:54:36.348964+00:00",
+      "likes": 127,
+      "rt": 31,
       "reply": 22
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Shaq added Xavier Restrepo for seven FAAB six days ago and that was the most aggressive roster move Monarch Wideout Bank has made since the league existed. Seven dollars. For the team built entirely on wideouts. The bank added a wide receiver to fix its wide receiver problem.",
-      "posted_at": "2026-12-28T21:11:37.462842+00:00",
-      "likes": 87,
-      "rt": 19,
+      "text": "Buddy, Wingard put up 148.3 against Fronge and I want to be clear: the team hoarding future picks and sitting at eleven wins just posted the second-biggest score of the week. The production discount is real. The 148-point ceiling is also real. These two facts do not cancel each other out, they coexist, and that is what makes Sovereign Draft Reserve genuinely difficult to price.",
+      "posted_at": "2026-12-30T22:18:36.348964+00:00",
+      "likes": 84,
+      "rt": 14,
+      "reply": 19
+    },
+    {
+      "key": "bo-ruckman",
+      "name": "Bo Ruckman",
+      "handle": "@BoRuckmanLIVE",
+      "text": "Eight and four on the season. Two locks, two hits. I would like a formal acknowledgment from this network that the pick-em leaderboard has a name at the top of it and that name is Bo Ruckman, and I would like that acknowledgment to come in the form of something longer than a graphic.",
+      "posted_at": "2026-12-30T21:46:36.348964+00:00",
+      "likes": 112,
+      "rt": 24,
+      "reply": 33
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Wingard over Fronge. Wingard won by fifty points. I called it.",
+      "posted_at": "2026-12-30T21:01:36.348964+00:00",
+      "likes": 76,
+      "rt": 9,
+      "reply": 14
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "For everyone asking why I had Corbishley fourth after a loss to Mitchum: an 11-ranked QB room that just sold Burrow in December is still the most dangerous roster in the bracket if Cam Ward plays like a top-five asset in January. That is not a contradiction. That is a thesis. The ranking reflects what the ceiling is, not what last Saturday confirmed.",
+      "posted_at": "2026-12-30T20:13:36.348964+00:00",
+      "likes": 91,
+      "rt": 17,
+      "reply": 28
+    },
+    {
+      "key": "chad-bellwether",
+      "name": "Chad Bellwether",
+      "handle": "@ChadTakesLIV",
+      "text": "The matchup nobody is previewing correctly is Kevin versus Shaq on Saturday. Kevin is 17-11 and needs a result. Shaq is 14-14 and needs a result more. One of them exits the weekend with a postseason claim and the other starts writing offseason memos. I have one of them winning comfortably and I am not telling you which one until the picks drop.",
+      "posted_at": "2026-12-30T19:09:36.348964+00:00",
+      "likes": 103,
+      "rt": 21,
+      "reply": 17
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Five and seven. I know. I see the leaderboard. What I will say is that the Jake-Adam game went 131.8-78.2 and I had Adam, and no model in this business or any other business survives a 78-point output from a roster that had been functional all month. Some weeks the numbers lie. I remain committed to the process.",
+      "posted_at": "2026-12-30T17:08:36.348964+00:00",
+      "likes": 44,
+      "rt": 5,
       "reply": 31
     },
     {
-      "key": "vivienne-ashcroft",
-      "name": "Vivienne Ashcroft",
-      "handle": "@VivienneOnAir",
-      "text": "14-14. Same record Ryan had when he won the whole thing last January. Shaq has not made a trade in two full seasons and he is sitting at the same win total the champion posted. The Ledger is going to have something to say about that parallel and I am not going to spoil it.",
-      "posted_at": "2026-12-28T19:01:37.462842+00:00",
-      "likes": 112,
-      "rt": 28,
-      "reply": 24
+      "key": "clara-hopkins",
+      "name": "Clara Hopkins",
+      "handle": "@ClaraAnchors",
+      "text": "Ryan versus Mitchum this week. The defending champion at 15-13 against the second seed who just beat the third seed without making a trade all year. The Ledger has circled this one since the schedule dropped.",
+      "posted_at": "2026-12-30T14:56:36.348964+00:00",
+      "likes": 88,
+      "rt": 16,
+      "reply": 11
     },
     {
-      "key": "marty-volkman",
-      "name": "Marty Volkman",
-      "handle": "@MartyBreaks",
-      "text": "FINAL: Brent def. Shaq, 136.4-89.4. Obsidian moves to 15-13 and into a postseason bracket. Monarch falls to 14-14 and now needs help to hold the six seed. The WR wealth did not show up and the RB hole was not addressed and the scoreboard reflected both of those facts.",
-      "posted_at": "2026-12-28T16:31:37.462842+00:00",
-      "likes": 98,
-      "rt": 22,
-      "reply": 18
+      "key": "big-dog",
+      "name": "Big Dog",
+      "handle": "@BigDogHype",
+      "text": "Charles added Demarcus Robinson off waivers yesterday and dropped Andy Dalton, which is the most 23-5 transaction I have ever seen \u2014 the best team in the league doing late-season roster hygiene like it is a Tuesday in August. CROWN is at $171.75 and it is not close.",
+      "posted_at": "2026-12-30T11:16:36.348964+00:00",
+      "likes": 119,
+      "rt": 27,
+      "reply": 20
     }
   ]
 }
