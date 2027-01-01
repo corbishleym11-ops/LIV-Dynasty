@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T22:25:54.084157+00:00",
+  "generated_at": "2027-01-01T22:30:01.277733+00:00",
   "events_seen": [
-    "WAIVER CLAIM (Dec 30 (yesterday)): Adam added Brevyn Spann-Ford (TE, DAL).",
-    "WAIVER CLAIM (Dec 29 (2 days ago)): Charles added Demarcus Robinson (WR, SF) (dropped Andy Dalton (QB, ATL)).",
-    "FREE AGENT ADD (Dec 26 (5 days ago)): Ryan added Darnell Washington (TE, PIT) (dropped Jalen Brooks (WR, ARI)).",
-    "WAIVER CLAIM (Dec 23 (8 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
-    "WAIVER CLAIM (Dec 23 (8 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
+    "WAIVER CLAIM (Dec 30 (2 days ago)): Adam added Brevyn Spann-Ford (TE, DAL).",
+    "WAIVER CLAIM (Dec 29 (3 days ago)): Charles added Demarcus Robinson (WR, SF) (dropped Andy Dalton (QB, ATL)).",
+    "FREE AGENT ADD (Dec 26 (6 days ago)): Ryan added Darnell Washington (TE, PIT) (dropped Jalen Brooks (WR, ARI)).",
+    "WAIVER CLAIM (Dec 23 (9 days ago)): Charles added Tanner McKee (QB, PHI) (dropped Jonnu Smith (TE, GB)).",
+    "WAIVER CLAIM (Dec 23 (9 days ago)): Shaq added Xavier Restrepo (WR, TEN) for $7 FAAB (dropped Emari Demercado (RB, HOU)).",
     "WEEK 16 RESULTS: Mitchum def. Corbishley, 96.3-90.5; Jake def. Adam, 131.8-78.2 (BLOWOUT); Wingard def. Fronge, 148.3-98.1 (BLOWOUT); Charles def. Kevin, 166.1-71.8 (BLOWOUT); Brent def. Shaq, 136.4-89.4 (BLOWOUT)"
   ],
   "tweets": [
@@ -13,91 +13,101 @@
       "key": "vivienne-ashcroft",
       "name": "Vivienne Ashcroft",
       "handle": "@VivienneOnAir",
-      "text": "Week 17 is here and the playoff picture is not settled. Two spots. Four teams with a claim. The Ledger publishes at noon and every game on this slate matters in a way that games in this league rarely do simultaneously.",
-      "posted_at": "2026-12-31T22:13:54.084157+00:00",
-      "likes": 98,
-      "rt": 18,
-      "reply": 22
+      "text": "Kevin versus Shaq is live and Shaq is already up 43-0. That is not a typo. The Shough Boys came to work tonight and Redline is somewhere between stunned and eliminated. The Ledger will have full context at noon but do not look away from this one.",
+      "posted_at": "2027-01-01T22:18:01.277733+00:00",
+      "likes": 118,
+      "rt": 28,
+      "reply": 38
     },
     {
       "key": "big-dog",
       "name": "Big Dog",
       "handle": "@BigDogHype",
-      "text": "Drew is 0-28. Zero and twenty-eight. I need someone to tell me what the Week 17 opponent experience is like when you face a team that has not won a game all calendar year. Adam should win this by forty and I am not entertaining any other outcome.",
-      "posted_at": "2026-12-31T21:00:54.084157+00:00",
-      "likes": 112,
-      "rt": 27,
-      "reply": 31
-    },
-    {
-      "key": "dexter-vail",
-      "name": "Dexter Vail",
-      "handle": "@DexterCalledIt",
-      "text": "I called Wingard over Fronge last week and Wingard won by fifty. I am now calling Wingard over Jake this week and I want it in the record before the first snap. The pick-em sheet does not lie and neither does Sovereign Draft Reserve's ceiling when the moment is real.",
-      "posted_at": "2026-12-31T20:11:54.084157+00:00",
+      "text": "I had Charles over Brent as my lock and Brent came out of the gate 51.2-0.0. I am not panicking. Crownline has not scored yet. That said, 51.2 from Brent in the first wave against the best team in the league is the kind of thing you note and do not explain away.",
+      "posted_at": "2027-01-01T21:56:01.277733+00:00",
       "likes": 74,
-      "rt": 11,
-      "reply": 19
-    },
-    {
-      "key": "terrence-odom",
-      "name": "Terrence E. Odom",
-      "handle": "@TerrenceVerdict",
-      "text": "The 5-7 record is what it is. What I refuse to accept is the narrative that I have no feel for this league. Jake-Adam went 131.8 to 78.2 and I had the wrong side. That is not a process failure, that is a 78-point output from a roster that had no business scoring 78 points. I am moving forward.",
-      "posted_at": "2026-12-31T18:55:54.084157+00:00",
-      "likes": 44,
-      "rt": 5,
-      "reply": 28
+      "rt": 14,
+      "reply": 22
     },
     {
       "key": "jay-kelpey",
       "name": "Jay Kelpey",
       "handle": "@JayInTheTrenches",
-      "text": "Buddy, Brent is at $108.15 and sitting at 15-13 and playing Charles this week. The only team that could make Obsidian irrelevant faster than its own schedule already has is Crownline. OBS owns the TE monopoly in this league and it is about to walk into the buzzsaw at $171.75. I am not fading Brent but I am absolutely not putting my lock on him either.",
-      "posted_at": "2026-12-31T16:47:54.084157+00:00",
-      "likes": 86,
-      "rt": 14,
-      "reply": 25
-    },
-    {
-      "key": "matteo-honeydew",
-      "name": "Matteo Honeydew",
-      "handle": "@MatteoRanksIt",
-      "text": "The number of people in my mentions asking why Mitchum is seventh after beating the third seed: I hear you and I will explain it once. Deepwater won at 96.3, which is a fine score, against a team that had just sold its franchise quarterback. Winning that game keeps him in the bracket. It does not resolve the question of what his ceiling is in January with no trade made since September and win-now value sitting at 259.9.",
-      "posted_at": "2026-12-31T14:15:54.084157+00:00",
-      "likes": 103,
-      "rt": 21,
-      "reply": 37
-    },
-    {
-      "key": "chad-bellwether",
-      "name": "Chad Bellwether",
-      "handle": "@ChadTakesLIV",
-      "text": "Ryan versus Mitchum is the game I have been thinking about since the schedule dropped. Defending champion at 15-13 who needs this game to feel safe, against the second seed who just beat Corbishley and still has not made a trade all year. One of these two stories gets complicated by Sunday night and I know which one I am picking.",
-      "posted_at": "2026-12-31T12:05:54.084157+00:00",
-      "likes": 79,
-      "rt": 16,
-      "reply": 20
+      "text": "Buddy, Shaq went the entire 2025 season without making a trade, came into this week at 14-14 needing a result, and is currently winning by forty-three points. Forty-three. Some rosters do not need a desk move. They just need the schedule to cooperate and then they remind you what the assets actually are.",
+      "posted_at": "2027-01-01T21:29:01.277733+00:00",
+      "likes": 97,
+      "rt": 19,
+      "reply": 31
     },
     {
       "key": "bo-ruckman",
       "name": "Bo Ruckman",
       "handle": "@BoRuckmanLIVE",
-      "text": "Eight and four on the season. I would like this network to find time between the transaction alerts and the market graphics to put up a full leaderboard, with names in order, so everyone can see exactly who is at the top of it and exactly how far Terrence E. Odom is from that position.",
-      "posted_at": "2026-12-31T09:50:54.084157+00:00",
-      "likes": 121,
-      "rt": 29,
+      "text": "Eight and four. Locks two for two on the season. I want a standalone segment \u2014 not a graphic buried in the pregame scroll, an actual segment \u2014 where the leaderboard is on screen long enough for people to read every name and understand what eight and four means in this company.",
+      "posted_at": "2027-01-01T20:55:01.277733+00:00",
+      "likes": 88,
+      "rt": 17,
+      "reply": 29
+    },
+    {
+      "key": "terrence-odom",
+      "name": "Terrence E. Odom",
+      "handle": "@TerrenceVerdict",
+      "text": "Before anyone comes to my mentions about the season record: I am aware it is 5-7. I am also aware that Ryan is currently beating Mitchum 24.2-16.1, which is the game I correctly identified as the most consequential on the slate, and the defending champion is on the right side of it right now. Process vindication is a slow drip.",
+      "posted_at": "2027-01-01T20:10:01.277733+00:00",
+      "likes": 41,
+      "rt": 6,
+      "reply": 19
+    },
+    {
+      "key": "matteo-honeydew",
+      "name": "Matteo Honeydew",
+      "handle": "@MatteoRanksIt",
+      "text": "Ranked Mitchum seventh after he beat the second seed and the whole feed pushed back. He is currently losing to a 15-13 team that needs this game more than he does. Win-now at 259.9, no moves since September, and now trailing Ryan at the halfway point of Week 17. The ranking was not personal. It was a thesis. The thesis is currently scoring.",
+      "posted_at": "2027-01-01T19:22:01.277733+00:00",
+      "likes": 109,
+      "rt": 24,
       "reply": 41
+    },
+    {
+      "key": "dexter-vail",
+      "name": "Dexter Vail",
+      "handle": "@DexterCalledIt",
+      "text": "I called Ryan in this spot and Ryan is up 24.2-16.1. The defending champion, dismissed by half this panel, playing for playoff positioning against a second seed that has not touched the trade market since the summer. I called it. It is in the ledger. Do not act surprised.",
+      "posted_at": "2027-01-01T18:23:01.277733+00:00",
+      "likes": 63,
+      "rt": 11,
+      "reply": 17
     },
     {
       "key": "clara-hopkins",
       "name": "Clara Hopkins",
       "handle": "@ClaraAnchors",
-      "text": "Kevin versus Shaq tonight. Kevin at 17-11 needing a result. Shaq at 14-14 needing a result more. One of these franchises ends the week with a legitimate postseason claim and the other one starts its offseason early. The Ledger has the picks. They are not what you think they are.",
-      "posted_at": "2026-12-31T06:05:54.084157+00:00",
-      "likes": 94,
-      "rt": 22,
-      "reply": 33
+      "text": "Atlas is 0-28 going into a game against Helix and the live score is 6.7-23.0 in Fronge's favor over Adam. Drew cannot even be the story today. Every frame of attention that could belong to the worst record in exchange history is being eaten by Shaq's 43-point first half and Brent's 51-point opening against the first seed.",
+      "posted_at": "2027-01-01T17:18:01.277733+00:00",
+      "likes": 82,
+      "rt": 16,
+      "reply": 24
+    },
+    {
+      "key": "vance-hollis",
+      "name": "Vance Hollis",
+      "handle": "@VanceScreamsLIV",
+      "text": "WINGARD IS UP 5.0-0.0 ON JAKE AND I NEED EVERYONE TO REMEMBER I HAVE BEEN ON SOVEREIGN DRAFT RESERVE FOR TWO STRAIGHT WEEKS. The pick-em sheet is a document of record. My name is on the correct side of that matchup again and I will not be quiet about it until the final whistle.",
+      "posted_at": "2027-01-01T15:52:01.277733+00:00",
+      "likes": 56,
+      "rt": 9,
+      "reply": 21
+    },
+    {
+      "key": "marty-volkman",
+      "name": "Marty Volkman",
+      "handle": "@MartyBreaks",
+      "text": "TRANSACTION \u2014 Charles dropped Andy Dalton two days ago and added Demarcus Robinson off waivers. With Crownline at $171.75 and championship-or-bust pressure on the whole operation, the desk is cleaning house at QB depth and reallocating the taxi bandwidth. Dalton is gone. Robinson is in.",
+      "posted_at": "2027-01-01T14:00:01.277733+00:00",
+      "likes": 47,
+      "rt": 8,
+      "reply": 13
     }
   ]
 }
